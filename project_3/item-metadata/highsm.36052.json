@@ -1,0 +1,1654 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Highsmith, C. M., photographer. (2015) <cite>Public library building in the town of Antonito in Conejos County, Colorado, near the New Mexico border</cite>. United States Conejos County Antonito Colorado, 2015. -09-30. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2017686535/.",
+    "chicago": "Highsmith, Carol M, photographer. <cite>Public library building in the town of Antonito in Conejos County, Colorado, near the New Mexico border</cite>. United States Conejos County Antonito Colorado, 2015. -09-30. Photograph. https://www.loc.gov/item/2017686535/.",
+    "mla": "Highsmith, Carol M, photographer. <cite>Public library building in the town of Antonito in Conejos County, Colorado, near the New Mexico border</cite>. -09-30. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2017686535/&gt;."
+  },
+  "item": {
+    "_version_": 1730910283996594176,
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/2017686535/",
+      "http://www.loc.gov/item/2017686535/",
+      "http://www.loc.gov/pictures/item/2017686535/",
+      "https://www.loc.gov/pictures/collection/highsm/item/2017686535/",
+      "http://www.loc.gov/pictures/collection/highsm/item/2017686535/",
+      "http://www.loc.gov/resource/highsm.36052/",
+      "https://hdl.loc.gov/loc.pnp/highsm.36052",
+      "http://lccn.loc.gov/2017686535"
+    ],
+    "call_number": "LC-DIG-highsm- 36052 (ONLINE) [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Highsmith, Carol M., 1946-, photographer"
+    ],
+    "contributors": [
+      {
+        "highsmith, carol m.": "https://www.loc.gov/search/?fa=contributor:highsmith,+carol+m.&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2019-09-17T17:42:40Z",
+    "created_published": [
+      "2015-09-30."
+    ],
+    "created_published_date": "2015-09-30.",
+    "date": "2015-01-01",
+    "dates": [
+      {
+        "2015": "https://www.loc.gov/search/?dates=2015/2015&fo=json"
+      }
+    ],
+    "description": [
+      "1 photograph : digital, tiff file, color."
+    ],
+    "digital_id": [
+      "highsm 36052 //hdl.loc.gov/loc.pnp/highsm.36052"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-08-30T19:54:26.440Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/highsm/item/2017686535/#highsm",
+      "http://lccn.loc.gov/2017686535#catalog-split-11"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Digital photographs--Color--2010-2020."
+    ],
+    "genre": [
+      "Digital photographs--Color--2010-2020"
+    ],
+    "group": [
+      "highsm",
+      "catalog-split-11",
+      "catalog",
+      "carol-m-highsmith",
+      "main-catalog-split-11",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2017686535/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36000:36052/full/pct:3.125/0/default.jpg#h=181&w=271",
+      "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36000:36052/full/pct:6.25/0/default.jpg#h=362&w=543",
+      "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36000:36052/full/pct:12.5/0/default.jpg#h=724&w=1086",
+      "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36000:36052/full/pct:25/0/default.jpg#h=1448&w=2172"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "LC-DIG-highsm- 36052 (ONLINE) [P&P]",
+      "contributors": [
+        "Highsmith, Carol M., 1946- photographer."
+      ],
+      "control_number": "2017686535",
+      "created": "2019-09-17T17:42:40Z",
+      "created_published": "2015-09-30.",
+      "created_published_date": "2015-09-30.",
+      "creators": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Highsmith%2C%20Carol%20M.%2C%201946-&co=highsm",
+          "role": "photographer",
+          "title": "Highsmith, Carol M., 1946-"
+        }
+      ],
+      "date": "2015-09-30.",
+      "digital_id": [
+        "highsm 36052 //hdl.loc.gov/loc.pnp/highsm.36052"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Digital%20photographs--Color--2010-2020.&co=highsm",
+          "title": "Digital photographs--Color--2010-2020."
+        }
+      ],
+      "genre": [
+        "Digital photographs--Color--2010-2020"
+      ],
+      "id": "2017686535",
+      "language": [
+        "eng"
+      ],
+      "link": "https://www.loc.gov/pictures/item/2017686535/",
+      "marc": "https://www.loc.gov/pictures/item/2017686535/marc/",
+      "medium": [
+        "1 photograph : digital, tiff file, color."
+      ],
+      "medium_brief": "1 photograph :",
+      "mediums": [
+        "1 photograph : digital, tiff file, color."
+      ],
+      "modified": "2019-09-17T17:42:40Z",
+      "notes": [
+        "Title, date and keywords based on information provided by the photographer.",
+        "Credit line: Gates Frontiers Fund Colorado Collection within the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division.",
+        "Gift; Gates Frontiers Fund; 2015; (DLC/PP-2015:068).",
+        "Forms part of: Gates Frontiers Fund Colorado Collection within the Carol M. Highsmith Archive."
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/2017686535",
+        "https://www.loc.gov/item/hig2017001545"
+      ],
+      "other_control_numbers": [
+        "19557186",
+        "hig2017001545"
+      ],
+      "part_of": "Highsmith, Carol M., 1946- Carol M. Highsmith Archive.",
+      "place": [
+        {
+          "latitude": "",
+          "link": "https://www.loc.gov/pictures/related/?fi=place&q=Colorado--Conejos%20County--Antonito&co=highsm",
+          "longitude": "",
+          "title": "Colorado--Conejos County--Antonito"
+        }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-highsm-36052 (original digital file)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/highsm.36052"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/highsm/36000/36052_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/highsm/36000/36052r.jpg",
+      "sort_date": "2015",
+      "source_collection": [
+        "Highsmith, Carol M., 1946- Carol M. Highsmith Archive. "
+      ],
+      "source_created": "2017-02-14T00:00:00Z",
+      "source_modified": "2019-07-01T17:28:44Z",
+      "subject_headings": [
+        "United States--Colorado--Conejos County--Antonito.",
+        "America",
+        "Library buildings",
+        "Colorado--Conejos County--Antonito"
+      ],
+      "subjects": [
+        "United States--Colorado--Conejos County--Antonito",
+        "America",
+        "Library buildings"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/highsm/36000/36052_150px.jpg",
+      "title": "Public library building in the town of Antonito in Conejos County, Colorado, near the New Mexico border"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2017686535",
+    "link": "https://www.loc.gov/pictures/item/2017686535/",
+    "location": [
+      "united states",
+      "conejos county",
+      "antonito",
+      "colorado"
+    ],
+    "location_city": [
+      "antonito"
+    ],
+    "location_country": [
+      "united states"
+    ],
+    "location_county": [
+      "conejos county"
+    ],
+    "location_state": [
+      "colorado"
+    ],
+    "locations": [
+      {
+        "antonito": "https://www.loc.gov/search/?fa=location:antonito&fo=json"
+      },
+      {
+        "colorado": "https://www.loc.gov/search/?fa=location:colorado&fo=json"
+      },
+      {
+        "conejos county": "https://www.loc.gov/search/?fa=location:conejos+county&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "antonito": "https://www.loc.gov/search/?fa=location_city:antonito&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+      }
+    ],
+    "locations_county": [
+      {
+        "conejos county": "https://www.loc.gov/search/?fa=location_county:conejos+county&fo=json"
+      }
+    ],
+    "locations_state": [
+      {
+        "colorado": "https://www.loc.gov/search/?fa=location_state:colorado&fo=json"
+      }
+    ],
+    "marc": "https://www.loc.gov/pictures/item/2017686535/marc/",
+    "medium": [
+      "1 photograph : digital, tiff file, color."
+    ],
+    "medium_brief": "1 photograph :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2019-09-17T17:42:40Z",
+    "notes": [
+      "Title, date and keywords based on information provided by the photographer.",
+      "Credit line: Gates Frontiers Fund Colorado Collection within the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division.",
+      "Gift; Gates Frontiers Fund; 2015; (DLC/PP-2015:068).",
+      "Forms part of: Gates Frontiers Fund Colorado Collection within the Carol M. Highsmith Archive."
+    ],
+    "number": [
+      "http://www.loc.gov/item/19557186",
+      "online resource",
+      "http://www.loc.gov/item/2017686535",
+      "2017686535",
+      "http://www.loc.gov/item/hig2017001545",
+      "2019-07-01t17:28:44"
+    ],
+    "number_carrier_type": [
+      "online resource"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/19557186",
+      "http://www.loc.gov/item/hig2017001545",
+      "http://www.loc.gov/item/2017686535"
+    ],
+    "number_lccn": [
+      "2017686535"
+    ],
+    "number_source_modified": [
+      "2019-07-01t17:28:44"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "19557186",
+      "hig2017001545"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2017686535/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2017686535/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2017686535/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 70435,
+        "title": "highsmith (carol m.) archive",
+        "url": "https://www.loc.gov/collections/carol-m-highsmith/?fo=json"
+      },
+      {
+        "count": 909616,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163251,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1905549,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "https://www.loc.gov/pictures/related/?fi=place&q=Colorado--Conejos%20County--Antonito&co=highsm",
+        "longitude": "",
+        "title": "Colorado--Conejos County--Antonito"
+      }
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=highsm&pk=2017686535&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-highsm-36052 (original digital file)",
+    "reproductions": [
+      "<p>Some images in this collection are described in groups; others are  described individually. In some cases, all of the images in the  group display online, in other cases they do not. </p>\r\n<p>You can download online images yourself.  Alternatively, you can  purchase copies of various types. </p>\r\n<ol class=\"margin-bottom-double-li\">\r\n\t<li><strong>Determine whether the desired materials can be retrieved  online.</strong>\r\n\t\t<ul class=\"plain margin-bottom-single-li\">\r\n\t\t\t<li>Look in the <strong>Medium</strong> field above to determine whether  the description is for one photograph or more than one.</li>\r\n\t\t\t<li>If the description is for a single item and it is displaying, you can download or purchase a print.  Cite the number that begins  with \"LC-DIG...\" when purchasing copies through Library of Congress Duplication Services. </li>\r\n\t\t\t<li>If the description is for more than one item and there is  a \"Click for more images\" icon displaying, select that.  Individual images will display; you can download or purchase prints.  Cite the number that begins with \"LC-DIG...\" when purchasing  copies through Library of Congress Duplication Services. </li>\r\n\t\t\t<li>If the description is for more than one item and there is no \"Click for more images\" icon displaying, return to the \"About this Item\" tab and select the \"<em>Check for online items from this group</em>\" link.  Then select the \"Obtaining Copies\" tab for any retrieved items that are of interest. </li>\r\n\t\t</ul>\r\n\t</li>\r\n\t<li><strong>If the images do not display online</strong> -- Select images for reproduction through one of these methods:\r\n\t\t<ul class=\"plain margin-bottom-single-li\">\r\n\t\t\t<li>Visit the Prints &amp; Photographs Reading Room and request to view  the group (general information about service in the reading room is  available at: <a href=\"https://www.loc.gov/rr/print/info/001_ref.html\">https://www.loc.gov/rr/print/info/001_ref.html</a>).</li>\r\n\t\t\t<li>P&amp;P reading room staff can provide up to 15 photocopies of items  per calendar year. (Color images cannot be photocopied.) For assistance,  see our <a href=\"https://ask.loc.gov/prints-photographs/\">Ask a Librarian</a> page. OR</li>\r\n\t\t\t<li>Hire a freelance researcher to do further selection for you  (a list of researchers is available at: <a href=\"https://www.loc.gov/rr/print/resource/013_pic.html\">https://www.loc.gov/rr/print/resource/013_pic.html</a>). </li>\r\n\t\t</ul>\r\n\t</li>\r\n</ol>\r\n<h4>Purchasing Copies</h4>\r\n<p>Library of Congress Duplication Services can make copies of various  types from images in Prints &amp; Photographs Division Collections.   Price lists, contact information, and order forms are available on the <a href=\"https://www.loc.gov/preserv/pds/\">Duplication Services Web site</a>.</p>\r\n<p>Carol M. Highsmith sells prints of her photographs at: <a target=\"_blank\" href=\"http://photographsamerica.com/\">http://photographsamerica.com/ <i class=\"icon icon-external-link\"><span>External</span></i></a> .</p>\r\n"
+    ],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/highsm.36052"
+    ],
+    "resources": [
+      {
+        "caption": "original digital file",
+        "files": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36000:36052/full/pct:3.125/0/default.jpg",
+        "url": "https://www.loc.gov/resource/highsm.36052/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/482_high.html\">Carol M. Highsmith - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication.",
+    "rights_information": "No known restrictions on publication.",
+    "score": 19.47395,
+    "shard": "00",
+    "shelf_id": "LC-DIG-highsm- 36052 (ONLINE) [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "2015",
+    "source_collection": "Highsmith, Carol M., 1946- Carol M. Highsmith Archive.",
+    "source_created": "2017-02-14T00:00:00Z",
+    "source_modified": "2019-07-01T17:28:44Z",
+    "subject": [
+      "united states",
+      "color",
+      "colorado",
+      "antonito",
+      "digital photographs",
+      "conejos county",
+      "america",
+      "library buildings"
+    ],
+    "subject_headings": [
+      "United States--Colorado--Conejos County--Antonito",
+      "America",
+      "Library buildings"
+    ],
+    "subjects": [
+      {
+        "america": "https://www.loc.gov/search/?fa=subject:america&fo=json"
+      },
+      {
+        "antonito": "https://www.loc.gov/search/?fa=subject:antonito&fo=json"
+      },
+      {
+        "color": "https://www.loc.gov/search/?fa=subject:color&fo=json"
+      },
+      {
+        "colorado": "https://www.loc.gov/search/?fa=subject:colorado&fo=json"
+      },
+      {
+        "conejos county": "https://www.loc.gov/search/?fa=subject:conejos+county&fo=json"
+      },
+      {
+        "digital photographs": "https://www.loc.gov/search/?fa=subject:digital+photographs&fo=json"
+      },
+      {
+        "library buildings": "https://www.loc.gov/search/?fa=subject:library+buildings&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+      }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/highsm/36000/36052_150px.jpg",
+    "timestamp": "2022-04-23T14:38:01.555Z",
+    "title": "Public library building in the town of Antonito in Conejos County, Colorado, near the New Mexico border",
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2017686535/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/carol-m-highsmith/about-this-collection/",
+        "http://www.loc.gov/collections/highsm/",
+        "https://lccn.loc.gov/00650024",
+        "https://www.loc.gov/item/00650024",
+        "http://lccn.loc.gov/00650024",
+        "http://www.loc.gov/item/00650024/",
+        "https://search.catalog.loc.gov/instances/5e67e53e-f4ed-5430-aca7-fd919c2e642a",
+        "https://hdl.loc.gov/loc.pnp/pp.highsm"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "highsmith, carol m."
+      ],
+      "count": 70435,
+      "date": "1980",
+      "dates": [
+        "[1980 TO 2009]"
+      ],
+      "description": [
+        "The Carol M. Highsmith Archive features photographs documenting primarily the United States through more than 70,000 photos. The collection, which spans from 1980 to the present, includes landmark buildings, architectural renovation projects, landscapes and cityscapes, people and cultural events in a combined portrait of daily life. The archive is expected to grow to more than 100,000 photographs."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-14T06:30:23.407Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/carol-m-highsmith/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/carol-m-highsmith/500_500.jpg"
+      ],
+      "index": 1,
+      "items": "https://www.loc.gov/collections/carol-m-highsmith/",
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "washington d.c."
+      ],
+      "number": [
+        "2025-06-06t18:29:44.900000",
+        "00650024",
+        "sheet",
+        "online resource"
+      ],
+      "original_format": [
+        "collection",
+        "photo, print, drawing"
+      ],
+      "other_title": [
+        "Carol M. Highsmith archive",
+        "Carol M. Highsmith photograph archive"
+      ],
+      "partof": [
+        "highsmith (carol m.) archive",
+        "prints and photographs division",
+        "digital collections"
+      ],
+      "score": 33.090782,
+      "shelf_id": "~/collections/carol-m-highsmith/about-this-collection/",
+      "subject": [
+        "group portraits",
+        "dye destruction prints",
+        "portrait photographs",
+        "transparencies",
+        "film transparencies",
+        "gelatin silver prints",
+        "color",
+        "aerial photographs",
+        "arts and culture",
+        "art & design",
+        "safety film negatives",
+        "highsmith, carol m.",
+        "geography & places",
+        "architecture & design",
+        "architecture and design",
+        "american history",
+        "art & architecture",
+        "photographs, prints & posters",
+        "digital photographs"
+      ],
+      "timestamp": "2026-11-14T09:04:10.721Z",
+      "title": "Highsmith (Carol M.) Archive",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/carol-m-highsmith/about-this-collection/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/95504675",
+        "http://www.loc.gov/item/95504675/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g05600",
+        "http://www.loc.gov/resource/ppmsca.12895/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.12895",
+        "http://www.loc.gov/resource/cph.3c12283/",
+        "http://www.loc.gov/resource/cph.3g05600/",
+        "https://hdl.loc.gov/loc.pnp/cph.3c12283",
+        "https://www.loc.gov/pictures/item/95504675/",
+        "http://www.loc.gov/pictures/item/95504675/",
+        "https://www.loc.gov/pictures/collection/cph/item/95504675/",
+        "http://www.loc.gov/pictures/collection/cph/item/95504675/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "palmer, alfred t.",
+        "united states. office of war information. bureau of public inquiries"
+      ],
+      "date": "1943-01-01",
+      "dates": [
+        "1943"
+      ],
+      "description": [
+        "Woman working in an airplane factory."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-22T14:28:55.955Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-09",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-09",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/95504675/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/12800/12895_150px.jpg#h=150&w=96",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/12800/12895t.gif#h=150&w=96",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/12800/12895r.jpg#h=640&w=409",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/12800/12895v.jpg#h=1024&w=655"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "95504675",
+        "2006-10-02t12:15:32",
+        "http://www.loc.gov/item/95504675",
+        "http://www.loc.gov/item/11647060"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "catalog",
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints & photographs online catalog (library of congress)",
+        "miscellaneous items in high demand"
+      ],
+      "score": 17.337006,
+      "shelf_id": "POS - WWII - US .F34.J71 1943",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "united states",
+        "color",
+        "halftone photomechanical prints",
+        "economic & industrial aspects",
+        "war work",
+        "war posters",
+        "employment",
+        "world war",
+        "women"
+      ],
+      "timestamp": "2022-12-10T04:46:40.769Z",
+      "title": "The more women at work the sooner we win! Women are needed also as [...] See your local U.S. Employment Service.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/95504675/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "http://www.loc.gov/item/2002716751/",
+        "http://lccn.loc.gov/2002716751",
+        "http://www.loc.gov/resource/ppmsca.02885/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02885",
+        "https://www.loc.gov/pictures/item/2002716751/",
+        "http://www.loc.gov/pictures/item/2002716751/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002716751/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002716751/"
+      ],
+      "campaigns": [],
+      "date": "1943-01-01",
+      "dates": [
+        "1943"
+      ],
+      "description": [
+        "Advertisement for Camel cigarettes showing a Navy officer and a woman with cigarettes, and two scenes of a sailor and his girlfriend and one of the girlfriend gossiping with friends. Includes text that gives advice on what a girlfriend of a sailor should or should not say."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:19:55.674Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-15",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-15",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002716751/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02885_150px.jpg#h=150&w=117"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2011-03-16t18:53:21",
+        "2002716751",
+        "http://www.loc.gov/item/12874351"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "catalog",
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints & photographs online catalog (library of congress)",
+        "miscellaneous items in high demand"
+      ],
+      "score": 16.712564,
+      "shelf_id": "Illus. in AP2 .S2",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "united states",
+        "advertisements",
+        "color",
+        "navy",
+        "halftone photomechanical prints",
+        "women",
+        "people",
+        "smoking",
+        "cigarettes",
+        "periodical illustrations"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "[Do remember Camels are first in the service]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002716751/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "http://www.loc.gov/resource/cph.3g08144/",
+        "http://www.loc.gov/item/00652576/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g08144",
+        "http://lccn.loc.gov/00652576",
+        "https://www.loc.gov/pictures/item/00652576/",
+        "http://www.loc.gov/pictures/item/00652576/",
+        "https://www.loc.gov/pictures/collection/cph/item/00652576/",
+        "http://www.loc.gov/pictures/collection/cph/item/00652576/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hurst, fannie"
+      ],
+      "date": "1934-01-01",
+      "dates": [
+        "1934"
+      ],
+      "description": [
+        "Lobby card showing Claudette Colbert with Rochelle Hudson, playing her daughter, during a scene from the film \"Imitiation of Life\"."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T04:39:45.411Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-15",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-15",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00652576/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g00000/3g08000/3g08100/3g08144_150px.jpg#h=121&w=150"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "00652576",
+        "2010-10-08t16:42:32",
+        "http://www.loc.gov/item/12220881",
+        "http://www.loc.gov/item/00652576"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "catalog",
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints & photographs online catalog (library of congress)",
+        "miscellaneous items in high demand"
+      ],
+      "score": 16.254528,
+      "shelf_id": "Unprocessed in PR 13 CN 1998:012 [item]",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "colbert, claudette",
+        "color",
+        "mothers & children",
+        "lobby cards",
+        "hudson, rochelle",
+        "offset lithographs",
+        "motion pictures",
+        "performances"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "Carl Laemmle presents Claudette Colbert in Fannie Hurst's Imitation of Life",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/00652576/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/00652577/",
+        "http://www.loc.gov/resource/cph.3g08145/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g08145",
+        "http://lccn.loc.gov/00652577",
+        "https://www.loc.gov/pictures/item/00652577/",
+        "http://www.loc.gov/pictures/item/00652577/",
+        "https://www.loc.gov/pictures/collection/cph/item/00652577/",
+        "http://www.loc.gov/pictures/collection/cph/item/00652577/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "burnett, frances hodgson"
+      ],
+      "date": "1921-01-01",
+      "dates": [
+        "1921"
+      ],
+      "description": [
+        "Lobby card showing Mary Pickford about to punch actor Francis Marion during a scene from the film \"Little Lord Fauntleroy\"."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T04:39:45.411Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-00",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-00",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00652577/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g00000/3g08000/3g08100/3g08145_150px.jpg#h=121&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g00000/3g08000/3g08100/3g08145t.gif#h=121&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g00000/3g08000/3g08100/3g08145r.jpg#h=516&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g00000/3g08000/3g08100/3g08145v.jpg#h=826&w=1024"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2019-11-21t13:10:24",
+        "2010-10-08t16:37:03",
+        "00652577",
+        "http://www.loc.gov/item/12221055",
+        "http://www.loc.gov/item/00652577"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "catalog",
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints & photographs online catalog (library of congress)",
+        "miscellaneous items in high demand"
+      ],
+      "score": 16.254528,
+      "shelf_id": "Unprocessed in PR 13 CN 1998:012 [item]",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "pickford, mary",
+        "color",
+        "lobby cards",
+        "motion pictures",
+        "fighting",
+        "performances",
+        "collotypes"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "Mary Pickford in \"Little Lord Fauntleroy\"",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/00652577/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/cph.3b52437/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b52437",
+        "http://lccn.loc.gov/2002712187",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.54880",
+        "http://www.loc.gov/resource/cph.3a25581/",
+        "http://www.loc.gov/resource/ppmsca.54880/",
+        "https://hdl.loc.gov/loc.pnp/cph.3a25581",
+        "http://www.loc.gov/item/2002712187/",
+        "https://www.loc.gov/pictures/item/2002712187/",
+        "http://www.loc.gov/pictures/item/2002712187/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002712187/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002712187/"
+      ],
+      "campaigns": [],
+      "date": "1896-01-01",
+      "dates": [
+        "1896"
+      ],
+      "description": [
+        "Women circus performers and clowns with woman ringleader wearing tuxedo and top hat."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:18:37.162Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-14",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002712187/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/54800/54880_150px.jpg#h=114&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/54800/54880r.jpg#h=488&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/54800/54880v.jpg#h=780&w=1024"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/2002712187",
+        "http://www.loc.gov/item/12849054",
+        "2002712187",
+        "sheet",
+        "2019-07-29t10:38:44"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "catalog",
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints & photographs online catalog (library of congress)",
+        "miscellaneous items in high demand"
+      ],
+      "score": 16.254528,
+      "shelf_id": "POS - CIRCUS - Fore. & Sells 1896, no. 1",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "circus performers",
+        "color",
+        "american",
+        "circus posters",
+        "chromolithographs",
+        "employment",
+        "circuses & shows",
+        "women",
+        "cross dressing"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "Adam Forepaugh & Sells Brothers enormous shows combined",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002712187/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "highsm",
+      "catalog-split-11",
+      "catalog",
+      "carol-m-highsmith",
+      "main-catalog-split-11",
+      "main-catalog",
+      "collections-portal",
+      "awhbib",
+      "cph",
+      "catalog-split-09",
+      "american-womens-history",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-09",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "sanborn",
+      "afc/ofp/2021012",
+      "catalog-split-01",
+      "custodians-and-janitors-in-colorado",
+      "main-catalog-split-01"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "highsm.36052",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 0.8663296699523926,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "is_partial": true,
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/highsm.36052/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/highsm.36052/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1794664948.1453855,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 181,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36000:36052/full/pct:3.125/0/default.jpg",
+      "width": 271
+    },
+    {
+      "height": 362,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36000:36052/full/pct:6.25/0/default.jpg",
+      "width": 543
+    },
+    {
+      "height": 724,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36000:36052/full/pct:12.5/0/default.jpg",
+      "width": 1086
+    },
+    {
+      "height": 1448,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36000:36052/full/pct:25/0/default.jpg",
+      "width": 2172
+    },
+    {
+      "height": 5792,
+      "info": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36000:36052/info.json",
+      "levels": 7,
+      "mimetype": "image/jp2",
+      "size": 7372519,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/highsm/36000/36052.jp2",
+      "width": 8688
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=highsm&pk=2017686535&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sanborn00949_001/",
+        "https://hdl.loc.gov/loc.gmd/g4314am.g009491890",
+        "http://www.loc.gov/resource/g4314am.g009491890/"
+      ],
+      "campaigns": [],
+      "date": "1890-10",
+      "dates": [
+        "1890-10"
+      ],
+      "description": [
+        "Oct 1890. 2 sheet(s)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-10-08T18:05:40.447Z",
+      "group": [
+        "sanborn"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sanborn00949_001/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd431m/g4314m/g4314am/g009491890/00949_1890-0001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd431m/g4314m/g4314am/g009491890/00949_1890-0001.gif#h=150&w=126",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd431m:g4314m:g4314am:g009491890:00949_1890-0001/full/pct:12.5/0/default.jpg#h=956&w=806",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd431m:g4314m:g4314am:g009491890:00949_1890-0001/full/pct:25/0/default.jpg#h=1912&w=1612"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "conejos county",
+        "antonito",
+        "colorado"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/jp2"
+      ],
+      "number": [
+        "2018-04-24t09:37:54"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "american memory",
+        "sanborn maps"
+      ],
+      "score": 19.990675,
+      "shelf_id": "http://www.loc.gov/item/sanborn00949_001/",
+      "site": [
+        "ammem"
+      ],
+      "timestamp": "2024-10-08T18:20:28.648Z",
+      "title": "Sanborn Fire Insurance Map from Antonito, Conejos County, Colorado.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/sanborn00949_001/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sanborn00949_002/",
+        "https://hdl.loc.gov/loc.gmd/g4314am.g009491895",
+        "http://www.loc.gov/resource/g4314am.g009491895/"
+      ],
+      "campaigns": [],
+      "date": "1895-12",
+      "dates": [
+        "1895-12"
+      ],
+      "description": [
+        "Dec 1895. 2 sheet(s)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-10-08T18:05:40.447Z",
+      "group": [
+        "sanborn"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sanborn00949_002/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd431m/g4314m/g4314am/g009491895/00949_1895-0001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd431m/g4314m/g4314am/g009491895/00949_1895-0001.gif#h=150&w=126",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd431m:g4314m:g4314am:g009491895:00949_1895-0001/full/pct:12.5/0/default.jpg#h=956&w=806",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd431m:g4314m:g4314am:g009491895:00949_1895-0001/full/pct:25/0/default.jpg#h=1912&w=1612"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "conejos county",
+        "antonito",
+        "colorado"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/jp2"
+      ],
+      "number": [
+        "2018-04-24t09:37:54"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "american memory",
+        "sanborn maps"
+      ],
+      "score": 19.990675,
+      "shelf_id": "http://www.loc.gov/item/sanborn00949_002/",
+      "site": [
+        "ammem"
+      ],
+      "timestamp": "2024-10-08T18:20:28.648Z",
+      "title": "Sanborn Fire Insurance Map from Antonito, Conejos County, Colorado.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/sanborn00949_002/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sanborn00949_003/",
+        "https://hdl.loc.gov/loc.gmd/g4314am.g009491900",
+        "http://www.loc.gov/resource/g4314am.g009491900/"
+      ],
+      "campaigns": [],
+      "date": "1900-07",
+      "dates": [
+        "1900-07"
+      ],
+      "description": [
+        "Jul 1900. 2 sheet(s)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-10-08T18:05:40.447Z",
+      "group": [
+        "sanborn"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sanborn00949_003/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd431m/g4314m/g4314am/g009491900/00949_1900-0001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd431m/g4314m/g4314am/g009491900/00949_1900-0001.gif#h=150&w=126",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd431m:g4314m:g4314am:g009491900:00949_1900-0001/full/pct:12.5/0/default.jpg#h=956&w=806",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd431m:g4314m:g4314am:g009491900:00949_1900-0001/full/pct:25/0/default.jpg#h=1912&w=1612"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "conejos county",
+        "antonito",
+        "colorado"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/jp2"
+      ],
+      "number": [
+        "2018-04-24t09:37:54"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "american memory",
+        "sanborn maps"
+      ],
+      "score": 19.990675,
+      "shelf_id": "http://www.loc.gov/item/sanborn00949_003/",
+      "site": [
+        "ammem"
+      ],
+      "timestamp": "2024-10-08T18:20:28.648Z",
+      "title": "Sanborn Fire Insurance Map from Antonito, Conejos County, Colorado.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/sanborn00949_003/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sanborn00949_004/",
+        "https://hdl.loc.gov/loc.gmd/g4314am.g009491909",
+        "http://www.loc.gov/resource/g4314am.g009491909/"
+      ],
+      "campaigns": [],
+      "date": "1909-11",
+      "dates": [
+        "1909-11"
+      ],
+      "description": [
+        "Nov 1909. 2 sheet(s)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-10-08T18:05:40.447Z",
+      "group": [
+        "sanborn"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sanborn00949_004/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd431m/g4314m/g4314am/g009491909/00949_1909-0001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd431m/g4314m/g4314am/g009491909/00949_1909-0001.gif#h=150&w=126",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd431m:g4314m:g4314am:g009491909:00949_1909-0001/full/pct:12.5/0/default.jpg#h=956&w=806",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd431m:g4314m:g4314am:g009491909:00949_1909-0001/full/pct:25/0/default.jpg#h=1912&w=1612"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "conejos county",
+        "antonito",
+        "colorado"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/jp2"
+      ],
+      "number": [
+        "2018-04-24t09:37:54"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "american memory",
+        "sanborn maps"
+      ],
+      "score": 19.990675,
+      "shelf_id": "http://www.loc.gov/item/sanborn00949_004/",
+      "site": [
+        "ammem"
+      ],
+      "timestamp": "2024-10-08T18:20:28.648Z",
+      "title": "Sanborn Fire Insurance Map from Antonito, Conejos County, Colorado.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/sanborn00949_004/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sanborn00949_005/",
+        "https://hdl.loc.gov/loc.gmd/g4314am.g009491914",
+        "http://www.loc.gov/resource/g4314am.g009491914/"
+      ],
+      "campaigns": [],
+      "date": "1914-08",
+      "dates": [
+        "1914-08"
+      ],
+      "description": [
+        "Aug 1914. 2 sheet(s)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-10-08T18:05:40.447Z",
+      "group": [
+        "sanborn"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sanborn00949_005/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd431m/g4314m/g4314am/g009491914/00949_1914-0001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd431m/g4314m/g4314am/g009491914/00949_1914-0001.gif#h=150&w=126",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd431m:g4314m:g4314am:g009491914:00949_1914-0001/full/pct:12.5/0/default.jpg#h=956&w=806",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd431m:g4314m:g4314am:g009491914:00949_1914-0001/full/pct:25/0/default.jpg#h=1912&w=1612"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "conejos county",
+        "antonito",
+        "colorado"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/jp2"
+      ],
+      "number": [
+        "2018-04-24t09:37:54"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "american memory",
+        "sanborn maps"
+      ],
+      "score": 19.990675,
+      "shelf_id": "http://www.loc.gov/item/sanborn00949_005/",
+      "site": [
+        "ammem"
+      ],
+      "timestamp": "2024-10-08T18:20:28.648Z",
+      "title": "Sanborn Fire Insurance Map from Antonito, Conejos County, Colorado.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/sanborn00949_005/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2023655433",
+        "http://www.loc.gov/item/2023655433/",
+        "https://hdl.loc.gov/loc.afc/afc2021012.afc2021012_005_sr01",
+        "http://www.loc.gov/resource/afc2021012.afc2021012_005_sr01/",
+        "http://www.loc.gov/resource/afc2021012.afc2021012_005_ph/",
+        "http://www.loc.gov/resource/afc2021012.afc2021012_005_ms01/",
+        "http://www.loc.gov/resource/afc2021012.afc2021012_005_ms02/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "occupational folklife project",
+        "patraca, juan manuel",
+        "torres, cynthia l."
+      ],
+      "date": "2022",
+      "dates": [
+        "2022"
+      ],
+      "description": [
+        "Juan Manuel Patraca is a custodian, activist and organizer for worker rights, and a published poet. He talks about starting his first job in Mexico as a five-year old blacksmith's apprentice, migrating to the United States, and how he has continued educating himself throughout his career. He discusses his extensive resume as an activist involved in improving the wages and working conditions of his fellow workers on both sides of the border; and his pride in writing poetry and presenting it to audiences that have included such notables as President Obama. Mr. Patraca's poem \u201cJustice for Janitors\u201d from his book 32 Biographies of Humble People is included at the end of the transcription."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-08-19T19:53:48.324Z",
+      "group": [
+        "afc/ofp/2021012",
+        "catalog-split-01",
+        "catalog",
+        "custodians-and-janitors-in-colorado",
+        "main-catalog-split-01"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2023655433/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021012:afc2021012_005:afc2021012_005_ph:afc2021012_005_ph01/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021012:afc2021012_005:afc2021012_005_ph:afc2021012_005_ph01/full/pct:12.5/0/default.jpg#h=457&w=305",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021012:afc2021012_005:afc2021012_005_ph:afc2021012_005_ph01/full/pct:25/0/default.jpg#h=915&w=610",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021012:afc2021012_005:afc2021012_005_ph:afc2021012_005_ph01/full/pct:50/0/default.jpg#h=1830&w=1221",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021012:afc2021012_005:afc2021012_005_ph:afc2021012_005_ph01/full/pct:100/0/default.jpg#h=3660&w=2442"
+      ],
+      "index": 6,
+      "language": [
+        "english",
+        "spanish"
+      ],
+      "location": [
+        "lakewood",
+        "colorado"
+      ],
+      "mime_type": [
+        "audio/mp3",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2024-01-02t09:44:23",
+        "2023655433",
+        "online resource"
+      ],
+      "online_format": [
+        "audio",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "american folklife center",
+        "catalog",
+        "custodians and janitors in colorado: archie green fellows project, 2021-2022",
+        "occupational folklife project"
+      ],
+      "score": 19.921192,
+      "shelf_id": "http://lccn.loc.gov/2023655433",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "job satisfaction",
+        "colorado",
+        "employee rights",
+        "wages",
+        "quality of work life",
+        "discrimination in employment",
+        "labor disputes",
+        "sound recordings",
+        "patraca, juan manuel",
+        "oral histories",
+        "vocational education",
+        "color",
+        "cleaning personnel",
+        "personal narratives",
+        "blue collar workers",
+        "economic conditions",
+        "collective bargaining",
+        "organizational change",
+        "digital photographs",
+        "labor unions",
+        "work environment",
+        "interviews",
+        "migrant labor"
+      ],
+      "timestamp": "2025-08-19T19:54:31.283Z",
+      "title": "Juan Manuel Patraca interview conducted by Cynthia Torres, 2022-01-22",
+      "type": [
+        "sound recording-nonmusical"
+      ],
+      "url": "https://www.loc.gov/item/2023655433/"
+    }
+  ],
+  "reproductions": "<p>\nSome images in this collection are described in groups; others are \ndescribed individually. In some cases, all of the images in the \ngroup display online, in other cases they do not.\n</p>\n\n<p>\nYou can download online images yourself.  Alternatively, you can \npurchase copies of various types.\n</p>\n\n<ol>\n<p>\t\n<strong><li>Determine whether the desired materials can be retrieved \nonline.</strong>\n</p>\n<ul>\n<p>\t\n<li>Look in the <strong>Medium</strong> field above to determine whether\n the description is for one photograph or more than one.</li>\n </p>\n <p>\n<li>If the description is for a single item and it is displaying, \nyou can download or purchase a print.  Cite the number that begins \nwith &quot;LC-DIG...&quot; when purchasing copies through Library of \nCongress Duplication Services.\n</p>\n<p>\n<li>If the description is for more than one item and there is \na &quot;Click for more images&quot; icon displaying, select that. \nIndividual images will display; you can download or purchase prints. \nCite the number that begins with &quot;LC-DIG...&quot; when purchasing \ncopies through Library of Congress Duplication Services.\n</p>\n<p>\n<li>If the description is for more than one item and there is no\n &quot;Click for more images&quot; icon displaying, return to the\n  &quot;About this Item&quot; tab and select the &quot;<i>Check for \n  online items from this group</i>&quot; link.  Then select the \n  \"Obtaining Copies\" tab for any retrieved items that are of interest.\n</p>\n</ul>\n</li>\n\n<p>\n<strong><li>If the images do not display online</strong> -- Select images for reproduction through one of these methods:\n</p>\n<ul>\n<p>\t\n<li>Visit the Prints &amp; Photographs Reading Room and request to view \nthe group (general information about service in the reading room is \navailable at: <a href=\"//www.loc.gov/rr/print/info/001_ref.html\">https://www.loc.gov/rr/print/info/001_ref.html</a>).</li>  \n</p>\n<p>\n<li>P&amp;P reading room staff can provide up to 15 photocopies of items \nper calendar year. (Color images cannot be photocopied.) For assistance,\n see our <a href=\"//www.loc.gov/rr/askalib/ask-print.html\">Ask a Librarian</a> page. OR</li>\n</p>\n<p>\n<li>Hire a freelance researcher to do further selection for you \n(a list of researchers is available at: \n<a href=\"//www.loc.gov/rr/print/resource/013_pic.html\">https://www.loc.gov/rr/print/resource/013_pic.html</a>).\n</p>\n</ul>\n</li>\n</ol>\n\n<p>\n<strong>Purchasing Copies</strong>\n</p>\n\n<p>\nLibrary of Congress Duplication Services can make copies of various \ntypes from images in Prints & Photographs Division Collections.  \nPrice lists, contact information, and order forms are available on the \n<a href=\"//www.loc.gov/duplicationservices/\">Duplication Services Web site</a>.\n</p>\n\n<p>\nCarol M. Highsmith sells prints of her photographs at: <a href=\"http://photographsamerica.com/\">http://photographsamerica.com/</a> .\n</p>  \n\n\n\n\n        ",
+  "resource": {
+    "caption": "original digital file",
+    "iiif_manifest_url": "https://www.loc.gov/resource/highsm.36052/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36000:36052/full/pct:3.125/0/default.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/highsm.36052/"
+  },
+  "resources": [
+    {
+      "caption": "original digital file",
+      "iiif_manifest_url": "https://www.loc.gov/resource/highsm.36052/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36000:36052/full/pct:3.125/0/default.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/highsm.36052/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1794664949012,
+  "type": "zoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/highsm.36052/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/highsm.36052/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/highsm.36052/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/highsm.36052/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/highsm.36052/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/highsm.36052/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/highsm.36052/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/highsm.36052/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/highsm.36052/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/highsm.36052/?fo=json&st=text"
+  }
+}
