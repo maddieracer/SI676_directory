@@ -1,0 +1,5 @@
+Metric,CollectionBuilder,Omeka S,Notes
+Resources hoped to gather,5,5,Five historical cat resources selected for the collection
+Resources actually gathered,5,5,Five metadata records prepared for loading
+Resource files identified,5,5,Count matching image files actually located and available for loading
+Resource files actually ingested,5,5,Count image files successfully loaded and linked to their records in each platform
