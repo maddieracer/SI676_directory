@@ -1,0 +1,1498 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Weidhaas, A. E., photographer. (1936) <cite>Brünnhilde</cite>. , 1936. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2017645524/.",
+    "chicago": "Weidhaas, Adolph Edward, photographer. <cite>Brünnhilde</cite>. , 1936. Photograph. https://www.loc.gov/item/2017645524/.",
+    "mla": "Weidhaas, Adolph Edward, photographer. <cite>Brünnhilde</cite>. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2017645524/&gt;."
+  },
+  "item": {
+    "_version_": 1764513618027610112,
+    "access_advisory": "Served by appointment only (Unprocessed). To make a request, see \"Access to Unprocessed Materials,\" https://www.loc.gov/rr/print/info/022_unpr.html",
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/2017645524/",
+      "http://www.loc.gov/item/2017645524/",
+      "http://www.loc.gov/pictures/item/2017645524/",
+      "https://www.loc.gov/pictures/collection/cph/item/2017645524/",
+      "http://www.loc.gov/pictures/collection/cph/item/2017645524/",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.51533",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.51533",
+      "http://www.loc.gov/resource/ppmsca.51533/",
+      "http://lccn.loc.gov/2017645524"
+    ],
+    "call_number": "Unprocessed in PR 06 CN 007-A [item] [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Weidhaas, Adolph Edward, photographer"
+    ],
+    "contributors": [
+      {
+        "weidhaas, adolph edward": "https://www.loc.gov/search/?fa=contributor:weidhaas,+adolph+edward&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2023-04-25T05:54:47Z",
+    "created_published": [
+      "[1936]"
+    ],
+    "created_published_date": "[1936]",
+    "date": "1936",
+    "dates": [
+      {
+        "1936": "https://www.loc.gov/search/?dates=1936/1936&fo=json"
+      }
+    ],
+    "description": [
+      "1 photograph : print ; sheet 12 x 9 cm. | Photograph shows side view of a cat wearing a winged helmet and breastplate armor in the role of the valkyrie Brünnhilde from the opera Der Ring des Niebelungen."
+    ],
+    "digital_id": [
+      "ppmsca 51533 https://hdl.loc.gov/loc.pnp/ppmsca.51533"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2023-04-29T12:27:45.781Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/cph/item/2017645524/#cph",
+      "http://lccn.loc.gov/2017645524#catalog-split-04"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Humorous pictures--1930-1940.",
+      "Photographic prints--1930-1940."
+    ],
+    "genre": [
+      "Humorous pictures--1930-1940",
+      "Photographic prints--1930-1940"
+    ],
+    "group": [
+      "cph",
+      "catalog-split-04",
+      "catalog",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-04",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2017645524/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51533_150px.jpg#h=150&w=117",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51533r.jpg#h=640&w=501",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51533v.jpg#h=1024&w=801"
+    ],
+    "index": 1,
+    "item": {
+      "access_advisory": "Served by appointment only (Unprocessed). To make a request, see \"Access to Unprocessed Materials,\" https://www.loc.gov/rr/print/info/022_unpr.html",
+      "call_number": "Unprocessed in PR 06 CN 007-A [item] [P&P]",
+      "contributors": [
+        "Weidhaas, Adolph Edward, photographer"
+      ],
+      "control_number": "2017645524",
+      "created": "2023-04-25T05:54:47Z",
+      "created_published": "[1936]",
+      "created_published_date": "[1936]",
+      "creators": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Weidhaas%2C%20Adolph%20Edward&co=cph",
+          "role": "photographer",
+          "title": "Weidhaas, Adolph Edward"
+        }
+      ],
+      "date": "[1936]",
+      "digital_id": [
+        "ppmsca 51533 https://hdl.loc.gov/loc.pnp/ppmsca.51533"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Humorous%20pictures--1930-1940.&co=cph",
+          "title": "Humorous pictures--1930-1940."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Photographic%20prints--1930-1940.&co=cph",
+          "title": "Photographic prints--1930-1940."
+        }
+      ],
+      "genre": [
+        "Humorous pictures--1930-1940",
+        "Photographic prints--1930-1940"
+      ],
+      "id": "2017645524",
+      "language": [
+        "eng"
+      ],
+      "link": "https://www.loc.gov/pictures/item/2017645524/",
+      "marc": "https://www.loc.gov/pictures/item/2017645524/marc/",
+      "medium": [
+        "1 photograph : print ; sheet 12 x 9 cm."
+      ],
+      "medium_brief": "1 photograph :",
+      "mediums": [
+        "1 photograph : print ; sheet 12 x 9 cm."
+      ],
+      "modified": "2023-04-25T05:54:48Z",
+      "notes": [
+        "J19376 U.S. Copyright Office.",
+        "Title from item.",
+        "Copyright by Adolph E. Weidhaas, Old Greenwich, Conn.",
+        "The story of this cat and a series of costumed photographs is published in \"Advertising & Selling,\" Volume 27, Issues 8-13 (1936).",
+        "Exhibited as a digital copy in: \"Not an Ostrich: And Other Images from America's Library\" at the Annenberg Space for Photography, 2018;  Portrait section.",
+        "Accessions box no. PR 06 CN 007A folder: cats",
+        "Annenberg batch 10"
+      ],
+      "other_control_numbers": [
+        "19436349"
+      ],
+      "raw_collections": [
+        "cph",
+        "diof",
+        "flickrppoc",
+        "pp"
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-ppmsca-51533 (digital file from original)",
+      "resource_links": [
+        "https://hdl.loc.gov/loc.pnp/ppmsca.51533"
+      ],
+      "restriction": "Served by appointment only (Unprocessed). To make a request, see \"Access to Unprocessed Materials,\" https://www.loc.gov/rr/print/info/022_unpr.html",
+      "rights_advisory": "No known restrictions on publication. No renewal in the U.S. Copyright Office (checked 5/2018).",
+      "rights_information": "No known restrictions on publication. No renewal in the U.S. Copyright Office (checked 5/2018).",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51533_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51533r.jpg",
+      "sort_date": "1936",
+      "source_created": "2017-01-10T00:00:00Z",
+      "source_modified": "2023-04-19T22:02:08Z",
+      "subject_headings": [
+        "Cats--1930-1940.",
+        "Animals in human situations--1930-1940.",
+        "Costumes--1930-1940."
+      ],
+      "subjects": [
+        "Cats--1930-1940",
+        "Animals in human situations--1930-1940",
+        "Costumes--1930-1940"
+      ],
+      "summary": "Photograph shows side view of a cat wearing a winged helmet and breastplate armor in the role of the valkyrie Brünnhilde from the opera Der Ring des Niebelungen.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51533_150px.jpg",
+      "title": "Brünnhilde"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2017645524",
+    "link": "https://www.loc.gov/pictures/item/2017645524/",
+    "marc": "https://www.loc.gov/pictures/item/2017645524/marc/",
+    "medium": [
+      "1 photograph : print ; sheet 12 x 9 cm."
+    ],
+    "medium_brief": "1 photograph :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2023-04-25T05:54:48Z",
+    "notes": [
+      "J19376 U.S. Copyright Office.",
+      "Title from item.",
+      "Copyright by Adolph E. Weidhaas, Old Greenwich, Conn.",
+      "The story of this cat and a series of costumed photographs is published in \"Advertising & Selling,\" Volume 27, Issues 8-13 (1936).",
+      "Exhibited as a digital copy in: \"Not an Ostrich: And Other Images from America's Library\" at the Annenberg Space for Photography, 2018;  Portrait section.",
+      "Accessions box no. PR 06 CN 007A folder: cats",
+      "Annenberg batch 10"
+    ],
+    "number": [
+      "2017645524",
+      "http://www.loc.gov/item/19436349",
+      "sheet",
+      "2023-04-19t22:02:08"
+    ],
+    "number_carrier_type": [
+      "sheet"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/19436349"
+    ],
+    "number_lccn": [
+      "2017645524"
+    ],
+    "number_source_modified": [
+      "2023-04-19t22:02:08"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "19436349"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2017645524/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2017645524/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2017645524/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 110443,
+        "title": "miscellaneous items in high demand",
+        "url": "https://www.loc.gov/search/?fa=partof:miscellaneous+items+in+high+demand&fo=json"
+      },
+      {
+        "count": 909541,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163271,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1905878,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "raw_collections": [
+      "cph",
+      "diof",
+      "flickrppoc",
+      "pp"
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=cph&pk=2017645524&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-ppmsca-51533 (digital file from original)",
+    "reproductions": [],
+    "resource_links": [
+      "https://hdl.loc.gov/loc.pnp/ppmsca.51533"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from original",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51533_150px.jpg",
+        "url": "https://www.loc.gov/resource/ppmsca.51533/"
+      }
+    ],
+    "restriction": "Served by appointment only (Unprocessed). To make a request, see \"Access to Unprocessed Materials,\" https://www.loc.gov/rr/print/info/022_unpr.html",
+    "rights": [],
+    "rights_advisory": "No known restrictions on publication. No renewal in the U.S. Copyright Office (checked 5/2018).",
+    "rights_information": "No known restrictions on publication. No renewal in the U.S. Copyright Office (checked 5/2018).",
+    "score": 19.475159,
+    "shard": "00",
+    "shelf_id": "Unprocessed in PR 06 CN 007-A [item] [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1936",
+    "source_created": "2017-01-10T00:00:00Z",
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "humorous pictures",
+      "photographic prints",
+      "cats",
+      "costumes",
+      "animals in human situations"
+    ],
+    "subject_headings": [
+      "Cats--1930-1940",
+      "Animals in human situations--1930-1940",
+      "Costumes--1930-1940"
+    ],
+    "subjects": [
+      {
+        "animals in human situations": "https://www.loc.gov/search/?fa=subject:animals+in+human+situations&fo=json"
+      },
+      {
+        "cats": "https://www.loc.gov/search/?fa=subject:cats&fo=json"
+      },
+      {
+        "costumes": "https://www.loc.gov/search/?fa=subject:costumes&fo=json"
+      },
+      {
+        "humorous pictures": "https://www.loc.gov/search/?fa=subject:humorous+pictures&fo=json"
+      },
+      {
+        "photographic prints": "https://www.loc.gov/search/?fa=subject:photographic+prints&fo=json"
+      }
+    ],
+    "summary": "Photograph shows side view of a cat wearing a winged helmet and breastplate armor in the role of the valkyrie Brünnhilde from the opera Der Ring des Niebelungen.",
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51533_150px.jpg",
+    "timestamp": "2023-04-29T12:28:38.382Z",
+    "title": "Brünnhilde",
+    "type": [
+      "still image"
+    ],
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2017645524/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2022654743/",
+        "http://www.loc.gov/item/2022654743/",
+        "http://www.loc.gov/pictures/item/2022654743/",
+        "https://www.loc.gov/pictures/collection/cph/item/2022654743/",
+        "http://www.loc.gov/pictures/collection/cph/item/2022654743/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.83927",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.83927",
+        "http://www.loc.gov/resource/ppmsca.83927/",
+        "http://lccn.loc.gov/2022654743"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "weidhaas, adolph edward"
+      ],
+      "date": "1936",
+      "dates": [
+        "1936"
+      ],
+      "description": [
+        "1 photograph : gelatin silver print ; sheet 12 x 9 cm. | Photograph shows front view of a cat wearing a winged helmet and breastplate armor in the role of the valkyrie Brünnhilde from the opera Der Ring des Niebelungen."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-04-29T12:27:45.781Z",
+      "group": [
+        "cph",
+        "catalog-split-03",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2022654743/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/83900/83927_150px.jpg#h=150&w=116",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/83900/83927r.jpg#h=640&w=496",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/83900/83927v.jpg#h=1024&w=793"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2022654743",
+        "http://www.loc.gov/item/22847572",
+        "sheet",
+        "2023-04-19t22:02:00"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "miscellaneous items in high demand",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog"
+      ],
+      "score": 47.585804,
+      "shelf_id": "Unprocessed in PR 06 CN 007-A [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "humorous pictures",
+        "photographic prints",
+        "cats",
+        "costumes",
+        "animals in human situations"
+      ],
+      "timestamp": "2023-04-29T12:28:38.382Z",
+      "title": "Brünnhilde",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2022654743/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2013648266/",
+        "http://www.loc.gov/item/2013648266/",
+        "http://www.loc.gov/pictures/item/2013648266/",
+        "https://www.loc.gov/pictures/collection/cph/item/2013648266/",
+        "http://www.loc.gov/pictures/collection/cph/item/2013648266/",
+        "https://hdl.loc.gov/loc.pnp/ds.04028",
+        "https://hdl.loc.gov/loc.pnp/ds.04028",
+        "http://www.loc.gov/resource/ds.04028/",
+        "http://lccn.loc.gov/2013648266"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "frees, harry whittier"
+      ],
+      "date": "1914-01-01",
+      "dates": [
+        "1914"
+      ],
+      "description": [
+        "1 photographic print. | Photograph shows two kittens wearing dresses at a table with a birthday cake."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-03-14T15:03:41.660Z",
+      "group": [
+        "cph",
+        "catalog-split-06",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-06",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2013648266/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04028_150px.jpg#h=115&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04028r.jpg#h=490&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04028v.jpg#h=784&w=1024"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2013648266",
+        "http://www.loc.gov/item/17785839",
+        "2023-02-13t17:25:00"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "lot 11513",
+        "miscellaneous items in high demand",
+        "catalog"
+      ],
+      "score": 31.233839,
+      "shelf_id": "LOT 11513 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "humorous pictures",
+        "birthday parties",
+        "photographic prints",
+        "baby animals",
+        "cats",
+        "animals in human situations"
+      ],
+      "timestamp": "2023-03-14T15:47:46.329Z",
+      "title": "The birthday cake",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2013648266/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2013648280/",
+        "http://www.loc.gov/item/2013648280/",
+        "http://www.loc.gov/pictures/item/2013648280/",
+        "https://www.loc.gov/pictures/collection/cph/item/2013648280/",
+        "http://www.loc.gov/pictures/collection/cph/item/2013648280/",
+        "https://hdl.loc.gov/loc.pnp/ds.04042",
+        "https://hdl.loc.gov/loc.pnp/ds.04042",
+        "http://www.loc.gov/resource/ds.04042/",
+        "http://lccn.loc.gov/2013648280"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "frees, harry whittier"
+      ],
+      "date": "1914-01-01",
+      "dates": [
+        "1914"
+      ],
+      "description": [
+        "1 photographic print. | Photograph shows a kitten preparing to bowl."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-03-14T15:09:41.370Z",
+      "group": [
+        "cph",
+        "catalog-split-02",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2013648280/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04042_150px.jpg#h=115&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04042r.jpg#h=490&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04042v.jpg#h=784&w=1024"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2023-01-24t14:34:11",
+        "2013648280",
+        "http://www.loc.gov/item/17786132"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "lot 11513",
+        "miscellaneous items in high demand",
+        "catalog"
+      ],
+      "score": 31.233839,
+      "shelf_id": "LOT 11513 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "humorous pictures",
+        "photographic prints",
+        "bowling",
+        "baby animals",
+        "cats",
+        "animals in human situations"
+      ],
+      "timestamp": "2023-03-14T15:47:46.329Z",
+      "title": "Ten pins",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2013648280/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2013648291/",
+        "http://www.loc.gov/item/2013648291/",
+        "http://www.loc.gov/pictures/item/2013648291/",
+        "https://www.loc.gov/pictures/collection/cph/item/2013648291/",
+        "http://www.loc.gov/pictures/collection/cph/item/2013648291/",
+        "http://www.loc.gov/resource/ds.04046/",
+        "https://hdl.loc.gov/loc.pnp/ds.04046",
+        "http://lccn.loc.gov/2013648291"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "frees, harry whittier"
+      ],
+      "date": "1914-01-01",
+      "dates": [
+        "1914"
+      ],
+      "description": [
+        "1 photographic print. | Photograph shows two kittens wearing clothes with a toy horse or mule pulling a broken down toy car."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T13:02:21.622Z",
+      "group": [
+        "cph",
+        "catalog-split-04",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2013648291/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04046_150px.jpg#h=115&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04046r.jpg#h=490&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04046v.jpg#h=784&w=1024"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/17790936",
+        "2013-06-25t13:29:15",
+        "2013648291"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "lot 11513",
+        "miscellaneous items in high demand",
+        "catalog"
+      ],
+      "score": 31.233839,
+      "shelf_id": "LOT 11513 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "humorous pictures",
+        "photographic prints",
+        "baby animals",
+        "automobile breakdowns",
+        "cats",
+        "toys",
+        "animals in human situations"
+      ],
+      "timestamp": "2022-05-02T06:24:33.524Z",
+      "title": "The breakdown",
+      "url": "https://www.loc.gov/item/2013648291/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2013648292/",
+        "http://www.loc.gov/item/2013648292/",
+        "http://www.loc.gov/pictures/item/2013648292/",
+        "https://www.loc.gov/pictures/collection/cph/item/2013648292/",
+        "http://www.loc.gov/pictures/collection/cph/item/2013648292/",
+        "http://www.loc.gov/resource/ds.04047/",
+        "https://hdl.loc.gov/loc.pnp/ds.04047",
+        "http://lccn.loc.gov/2013648292"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "frees, harry whittier"
+      ],
+      "date": "1914-01-01",
+      "dates": [
+        "1914"
+      ],
+      "description": [
+        "1 photographic print. | Photograph shows a kitten wearing a bathing suit standing on a diving board."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-24T20:19:02.767Z",
+      "group": [
+        "cph",
+        "catalog-split-05",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-05",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2013648292/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04047_150px.jpg#h=115&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04047r.jpg#h=490&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04047v.jpg#h=784&w=1024"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/17790943",
+        "2013-06-25t13:34:18",
+        "2013648292"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "lot 11513",
+        "miscellaneous items in high demand",
+        "catalog"
+      ],
+      "score": 31.233839,
+      "shelf_id": "LOT 11513 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "humorous pictures",
+        "photographic prints",
+        "baby animals",
+        "cats",
+        "animals in human situations",
+        "diving"
+      ],
+      "timestamp": "2022-05-02T06:24:33.524Z",
+      "title": "Ready for a dive",
+      "url": "https://www.loc.gov/item/2013648292/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2013648293/",
+        "http://www.loc.gov/item/2013648293/",
+        "http://www.loc.gov/pictures/item/2013648293/",
+        "https://www.loc.gov/pictures/collection/cph/item/2013648293/",
+        "http://www.loc.gov/pictures/collection/cph/item/2013648293/",
+        "http://www.loc.gov/resource/ds.04048/",
+        "http://lccn.loc.gov/2013648293",
+        "https://hdl.loc.gov/loc.pnp/ds.04048"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "frees, harry whittier"
+      ],
+      "date": "1914-01-01",
+      "dates": [
+        "1914"
+      ],
+      "description": [
+        "1 photographic print. | Photograph shows three kittens wearing pajamas with a candle."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-02-12T13:23:27.837Z",
+      "group": [
+        "cph",
+        "catalog-split-06",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-06",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2013648293/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04048_150px.jpg#h=115&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04048r.jpg#h=490&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/04000/04048v.jpg#h=784&w=1024"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/17790954",
+        "2022-02-04t10:05:40",
+        "2013648293"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "lot 11513",
+        "miscellaneous items in high demand",
+        "catalog"
+      ],
+      "score": 31.233839,
+      "shelf_id": "LOT 11513 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "humorous pictures",
+        "bedtime",
+        "photographic prints",
+        "baby animals",
+        "cats",
+        "animals in human situations"
+      ],
+      "timestamp": "2022-05-02T06:24:33.524Z",
+      "title": "Ready for bed",
+      "url": "https://www.loc.gov/item/2013648293/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "cph",
+      "catalog-split-04",
+      "catalog",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-04",
+      "main-catalog",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "wdlpartner",
+      "catalog-split-00",
+      "world-digital-library-partners",
+      "main-catalog-split-00",
+      "cfr107",
+      "code-of-federal-regulations-batch-4",
+      "cfr109",
+      "code-of-federal-regulations-batch-5",
+      "cfr106",
+      "code-of-federal-regulations-batch-3",
+      "cfr115",
+      "code-of-federal-regulations-batch-8"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 25,
+    "delimiter": null,
+    "digital_id": null,
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 1.3333628177642822,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": "2017645524/",
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "is_partial": true,
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/item/2017645524/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/item/2017645524/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "shards": [
+      "00"
+    ],
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "layouts/item/layout",
+    "timestamp": 1795113660.4794562,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=cph&pk=2017645524&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2021668043/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_14291/",
+        "http://www.loc.gov/resource/wdl.14291/",
+        "http://lccn.loc.gov/2021668043",
+        "https://hdl.loc.gov/loc.wdl/wdl.14291"
+      ],
+      "campaigns": [],
+      "date": "1800-01-01",
+      "dates": [
+        "1800"
+      ],
+      "description": [
+        "This manuscript containing fine paintings of cats is in the format of a samut khoi (Thai folding book) with 12 folios, which open from top to bottom. It was produced in the 19th century in central Thailand. Folding books were usually made from the bark of mulberry trees; minerals, plant liquids, and occasionally materials imported from China and Europe were used as paints. Sometimes the paper was blackened with lampblack or lacquer to make the paper stronger and more resistant to damage by insects or humidity. Such books were mainly used for the production of non-religious manuscripts in central Thailand. The rather short captions give descriptions of the features of different types of cats that were known in Siam (present-day Thailand). For each type of cat there is also a note explaining what effect keeping this cat might have on its owner. Unfortunately, as is often the case with Thai manuscripts, no author name, illustrator name, or date is given in the manuscript. In 19th century Siam, there was a tradition of producing treatises on animals that  played important roles at the royal court and in monasteries. Among such were, first of all, elephants, particularly albinos, but also horses and cats. The breeding of the famous Siamese cats was originally reserved for the royal family. Certain cats also were believed to be the \"keepers\" of Buddhist temples, which resulted in these cats being closely guarded and highly revered. There was a strong belief that certain types of cats could bring good luck, prosperity, or health to the owner, whereas other types of cats were regarded as unlucky and to be avoided. For example, a white cat with nine black spots, auspicious green eyes, and a strong and beautiful voice was regarded as a lucky cat. It was said that however poor the owner of this cat might be, he or she would become a respected person and gain a high social status. The manuscript was brought to the British Library in February 2011 by the wife of an elderly manuscripts collector in the United Kingdom. The manuscript could easily be identified as a treatise on cats, similar to a manuscript already in the library's Thai collections (Or 16008). The significant difference between the two manuscripts is that the illustrations in this item are watercolor paintings on cream-colored paper, whereas the other manuscript contains drawings in white chalk on blackened paper."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T05:37:07.356Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-00",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-00",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021668043/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:6.25/0/default.jpg#h=270&w=407",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:12.5/0/default.jpg#h=541&w=814",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:25/0/default.jpg#h=1082&w=1628",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:50/0/default.jpg#h=2165&w=3257",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:100/0/default.jpg#h=4330&w=6514"
+      ],
+      "index": 1,
+      "language": [
+        "thai"
+      ],
+      "location": [
+        "thailand"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021-06-01t15:58:38",
+        "2021668043"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "the british library",
+        "world digital library - partner items",
+        "world digital library",
+        "catalog"
+      ],
+      "score": 8.049566,
+      "shelf_id": "http://lccn.loc.gov/2021668043",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "1800 to 1899",
+        "thailand",
+        "cats",
+        "cat breeds",
+        "folklore",
+        "buddhism"
+      ],
+      "timestamp": "2022-09-11T21:39:50.105Z",
+      "title": "Treatise on Cats.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021668043/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/cfr1974025-T9CIIIP355/",
+        "http://www.loc.gov/resource/cfr.cfr1974025-T9CIIIP355/",
+        "http://www.loc.gov/item/cfr.cfr1974025-T9CIIIP355/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "national archives and records administration"
+      ],
+      "date": "1974-01-01",
+      "dates": [
+        "1974"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-05-24T20:17:08.950Z",
+      "group": [
+        "cfr107",
+        "code-of-federal-regulations-batch-4"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/cfr1974025-T9CIIIP355/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/cfr/cf/r1/97/40/25/-T/9C/II/IP/35/5/cfr1974025-T9CIIIP355/cfr1974025-T9CIIIP355.gif#h=150&w=100"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "code of federal regulations: 1974 revision",
+        "code of federal regulations: title 9: animals and animal products",
+        "law library of congress",
+        "code of federal regulations"
+      ],
+      "score": 8.049566,
+      "shelf_id": "Call Number: KF70.A3 Series: Title 9: Animals And Animal Products Series: 1974 Revision",
+      "subject": [
+        "periodical",
+        "government",
+        "law library",
+        "dogs",
+        "animals",
+        "executive agencies",
+        "animal practices",
+        "united states",
+        "government documents",
+        "cats",
+        "u.s. department of agriculture (u.s.d.a.)",
+        "law",
+        "administrative law and regulatory procedures",
+        "agricultural research",
+        "code of federal regulations"
+      ],
+      "timestamp": "2022-03-22T23:45:51.756Z",
+      "title": "Code of Federal Regulations: Certified Products For Dogs, Cats, And Other Carnivora; Inspection, Certification, And Identification As To Class, Quality, Quantity, And Condition, 9 C.F.R. (1974)",
+      "url": "https://www.loc.gov/item/cfr1974025-T9CIIIP355/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/cfr1976023-T9CIIIP355/",
+        "http://www.loc.gov/resource/cfr.cfr1976023-T9CIIIP355/",
+        "http://www.loc.gov/item/cfr.cfr1976023-T9CIIIP355/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "national archives and records administration"
+      ],
+      "date": "1976-01-01",
+      "dates": [
+        "1976"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-05-25T15:30:03.461Z",
+      "group": [
+        "cfr109",
+        "code-of-federal-regulations-batch-5"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/cfr1976023-T9CIIIP355/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/cfr/cf/r1/97/60/23/-T/9C/II/IP/35/5/cfr1976023-T9CIIIP355/cfr1976023-T9CIIIP355.gif#h=150&w=100"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "code of federal regulations: title 9: animals and animal products",
+        "law library of congress",
+        "code of federal regulations: 1976 edition",
+        "code of federal regulations"
+      ],
+      "score": 8.049566,
+      "shelf_id": "Call Number: KF70.A3 Series: Title 9: Animals And Animal Products Series: 1976 Edition",
+      "subject": [
+        "periodical",
+        "government",
+        "law library",
+        "dogs",
+        "animals",
+        "executive agencies",
+        "animal practices",
+        "united states",
+        "government documents",
+        "cats",
+        "u.s. department of agriculture (u.s.d.a.)",
+        "law",
+        "administrative law and regulatory procedures",
+        "agricultural research",
+        "code of federal regulations"
+      ],
+      "timestamp": "2022-03-22T23:37:31.547Z",
+      "title": "Code of Federal Regulations: Certified Products For Dogs, Cats, And Other Carnivora; Inspection, Certification, And Identification As To Class, Quality, Quantity, And Condition, 9 C.F.R. (1976)",
+      "url": "https://www.loc.gov/item/cfr1976023-T9CIIIP355/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/cfr1971025-T9CIIIP355/",
+        "http://www.loc.gov/resource/cfr.cfr1971025-T9CIIIP355/",
+        "http://www.loc.gov/item/cfr.cfr1971025-T9CIIIP355/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "national archives and records administration"
+      ],
+      "date": "1971-01-01",
+      "dates": [
+        "1971"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-05-24T18:38:37.598Z",
+      "group": [
+        "cfr106",
+        "code-of-federal-regulations-batch-3"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/cfr1971025-T9CIIIP355/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/cfr/cf/r1/97/10/25/-T/9C/II/IP/35/5/cfr1971025-T9CIIIP355/cfr1971025-T9CIIIP355.gif#h=150&w=100"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "code of federal regulations: 1971 revision",
+        "code of federal regulations: title 9: animals and animal products",
+        "law library of congress",
+        "code of federal regulations"
+      ],
+      "score": 8.049566,
+      "shelf_id": "Call Number: KF70.A3 Series: Title 9: Animals And Animal Products Series: 1971 Revision",
+      "subject": [
+        "periodical",
+        "government",
+        "law library",
+        "dogs",
+        "animals",
+        "executive agencies",
+        "animal practices",
+        "united states",
+        "government documents",
+        "cats",
+        "u.s. department of agriculture (u.s.d.a.)",
+        "law",
+        "administrative law and regulatory procedures",
+        "agricultural research",
+        "code of federal regulations"
+      ],
+      "timestamp": "2022-03-22T23:33:19.379Z",
+      "title": "Code of Federal Regulations: Certified Products For Dogs, Cats, And Other Carnivora; Inspection, Certification, And Identification As To Class, Quality, Quantity, And Condition, 9 C.F.R. (1971)",
+      "url": "https://www.loc.gov/item/cfr1971025-T9CIIIP355/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/cfr1985024-T9CIIIP355/",
+        "http://www.loc.gov/resource/cfr.cfr1985024-T9CIIIP355/",
+        "http://www.loc.gov/item/cfr.cfr1985024-T9CIIIP355/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "national archives and records administration"
+      ],
+      "date": "1985-01-01",
+      "dates": [
+        "1985"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-05-25T18:14:55.641Z",
+      "group": [
+        "cfr115",
+        "code-of-federal-regulations-batch-8"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/cfr1985024-T9CIIIP355/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/cfr/cf/r1/98/50/24/-T/9C/II/IP/35/5/cfr1985024-T9CIIIP355/cfr1985024-T9CIIIP355.gif#h=150&w=100"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "code of federal regulations: 1985 revision",
+        "code of federal regulations: title 9: animals and animal products",
+        "law library of congress",
+        "code of federal regulations"
+      ],
+      "score": 8.049566,
+      "shelf_id": "Call Number: KF70.A3 Series: Title 9: Animals And Animal Products Series: 1985 Revision",
+      "subject": [
+        "periodical",
+        "government",
+        "law library",
+        "dogs",
+        "animals",
+        "executive agencies",
+        "animal practices",
+        "united states",
+        "government documents",
+        "cats",
+        "u.s. department of agriculture (u.s.d.a.)",
+        "law",
+        "administrative law and regulatory procedures",
+        "agricultural research",
+        "code of federal regulations"
+      ],
+      "timestamp": "2022-03-23T00:38:36.177Z",
+      "title": "Code of Federal Regulations: Certified Products For Dogs, Cats, And Other Carnivora; Inspection, Certification, And Identification As To Class, Quality, Quantity, And Condition, 9 C.F.R. (1985)",
+      "url": "https://www.loc.gov/item/cfr1985024-T9CIIIP355/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/cfr1986024-T9CIIIP355/",
+        "http://www.loc.gov/resource/cfr.cfr1986024-T9CIIIP355/",
+        "http://www.loc.gov/item/cfr.cfr1986024-T9CIIIP355/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "national archives and records administration"
+      ],
+      "date": "1986-01-01",
+      "dates": [
+        "1986"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-05-25T18:23:38.050Z",
+      "group": [
+        "cfr115",
+        "code-of-federal-regulations-batch-8"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/cfr1986024-T9CIIIP355/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/cfr/cf/r1/98/60/24/-T/9C/II/IP/35/5/cfr1986024-T9CIIIP355/cfr1986024-T9CIIIP355.gif#h=150&w=100"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "code of federal regulations: title 9: animals and animal products",
+        "law library of congress",
+        "code of federal regulations: 1986 revision",
+        "code of federal regulations"
+      ],
+      "score": 8.049566,
+      "shelf_id": "Call Number: KF70.A3 Series: Title 9: Animals And Animal Products Series: 1986 Revision",
+      "subject": [
+        "periodical",
+        "government",
+        "law library",
+        "dogs",
+        "animals",
+        "executive agencies",
+        "animal practices",
+        "united states",
+        "government documents",
+        "cats",
+        "u.s. department of agriculture (u.s.d.a.)",
+        "law",
+        "administrative law and regulatory procedures",
+        "agricultural research",
+        "code of federal regulations"
+      ],
+      "timestamp": "2022-03-23T01:05:12.280Z",
+      "title": "Code of Federal Regulations: Certified Products For Dogs, Cats, And Other Carnivora; Inspection, Certification, And Identification As To Class, Quality, Quantity, And Condition, 9 C.F.R. (1986)",
+      "url": "https://www.loc.gov/item/cfr1986024-T9CIIIP355/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \ndisplay only as thumbnails outside the Library of Congress because of rights \nconsiderations, but you have access to larger size images on site.)\n</p>\n\n<p>  \nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n\n<p> \n<ol>\n<p>\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \npartially depend on whether it was made from the original or an \nintermediate such as a copy negative or transparency. If the Reproduction \nNumber field above includes a reproduction number that starts with \nLC-DIG..., then there is a digital image that was made directly \nfrom the original and is of sufficient resolution for most publication\n purposes.\n</li> \n</p>\n\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \nYou can use the reproduction number to purchase a copy from Duplication \nServices.  It will be made from the source listed in the parentheses after\n the number.  \n<p> \nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \n desire a copy showing color or tint (assuming the original has any), \n you can generally purchase a quality copy of the original in color by \n citing the Call Number listed above and including the catalog record \n (&quot;About This Item&quot;) with your request.\n </p>\n</li>\n\n<li><strong>If there is no information listed in the Reproduction Number field \nabove:</strong> You can generally purchase a quality copy through \nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n your request.\n</li>\n</ol>\n</p>\n\n<p> \nPrice lists, contact information, and order forms are available on the\n <a href=\"https://www.loc.gov/duplicationservices/\">Duplication Services Web site</a>.  \n</p>\n\n\n\n",
+  "resources": [
+    {
+      "caption": "digital file from original",
+      "files": [
+        [
+          {
+            "height": 0,
+            "levels": 1,
+            "mimetype": "image/tiff",
+            "size": 33955616,
+            "url": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/51500/51533u.tif",
+            "width": 0
+          },
+          {
+            "height": 150,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 77555,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51533_150px.jpg",
+            "width": 117
+          },
+          {
+            "height": 640,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 104823,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51533r.jpg",
+            "width": 501
+          },
+          {
+            "height": 1024,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 306199,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51533v.jpg",
+            "width": 801
+          }
+        ]
+      ],
+      "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51533_150px.jpg",
+      "url": "https://www.loc.gov/resource/ppmsca.51533/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1795113661813,
+  "unrestricted": true
+}

@@ -1,0 +1,1507 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Eugene, F., photographer. (1916) <cite>The Cat</cite>. , 1916. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/90710537/.",
+    "chicago": "Eugene, Frank, photographer. <cite>The Cat</cite>. , 1916. Photograph. https://www.loc.gov/item/90710537/.",
+    "mla": "Eugene, Frank, photographer. <cite>The Cat</cite>. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/90710537/&gt;."
+  },
+  "item": {
+    "_version_": 1731714064604725248,
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/90710537/",
+      "http://www.loc.gov/item/90710537/",
+      "http://www.loc.gov/pictures/item/90710537/",
+      "https://www.loc.gov/pictures/collection/cph/item/90710537/",
+      "http://www.loc.gov/pictures/collection/cph/item/90710537/",
+      "http://www.loc.gov/resource/cph.3c00170/",
+      "https://hdl.loc.gov/loc.pnp/cph.3c00170",
+      "http://lccn.loc.gov/90710537"
+    ],
+    "call_number": "Illus. in TR1.C5 1916/1917 (Case X) [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Eugene, Frank, 1865-1936, photographer"
+    ],
+    "contributors": [
+      {
+        "eugene, frank": "https://www.loc.gov/search/?fa=contributor:eugene,+frank&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2019-10-22T05:55:53Z",
+    "created_published": [
+      "1916."
+    ],
+    "created_published_date": "1916.",
+    "date": "1916-01-01",
+    "dates": [
+      {
+        "1916": "https://www.loc.gov/search/?dates=1916/1916&fo=json"
+      }
+    ],
+    "description": [
+      "1 photomechanical print : photogravure."
+    ],
+    "digital_id": [
+      "cph 3c00170 //hdl.loc.gov/loc.pnp/cph.3c00170"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-08-24T23:26:16.547Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/cph/item/90710537/#cph",
+      "http://lccn.loc.gov/90710537#catalog-split-00"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Periodical illustrations--1910-1920.",
+      "Photogravures--1910-1920."
+    ],
+    "genre": [
+      "Periodical illustrations--1910-1920",
+      "Photogravures--1910-1920"
+    ],
+    "group": [
+      "cph",
+      "catalog-split-00",
+      "catalog",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-00",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/90710537/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00100/3c00170_150px.jpg#h=150&w=121",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00100/3c00170t.gif#h=150&w=121",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00100/3c00170r.jpg#h=640&w=515",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00100/3c00170v.jpg#h=1024&w=824"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "Illus. in TR1.C5 1916/1917 (Case X) [P&P]",
+      "contributors": [
+        "Eugene, Frank, 1865-1936, photographer."
+      ],
+      "control_number": "90710537",
+      "created": "2019-10-22T05:55:53Z",
+      "created_published": "1916.",
+      "created_published_date": "1916.",
+      "creators": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Eugene%2C%20Frank%2C%201865-1936&co=cph",
+          "role": "photographer",
+          "title": "Eugene, Frank, 1865-1936"
+        }
+      ],
+      "date": "1916.",
+      "digital_id": [
+        "cph 3c00170 //hdl.loc.gov/loc.pnp/cph.3c00170"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Periodical%20illustrations--1910-1920.&co=cph",
+          "title": "Periodical illustrations--1910-1920."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Photogravures--1910-1920.&co=cph",
+          "title": "Photogravures--1910-1920."
+        }
+      ],
+      "genre": [
+        "Periodical illustrations--1910-1920",
+        "Photogravures--1910-1920"
+      ],
+      "id": "90710537",
+      "link": "https://www.loc.gov/pictures/item/90710537/",
+      "marc": "https://www.loc.gov/pictures/item/90710537/marc/",
+      "medium": [
+        "1 photomechanical print : photogravure."
+      ],
+      "medium_brief": "1 photomechanical print :",
+      "mediums": [
+        "1 photomechanical print : photogravure."
+      ],
+      "modified": "2019-10-22T05:55:54Z",
+      "notes": [
+        "Illus. in: Camera Work, no. 48, October 1916, plate I.",
+        "Title from item."
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/90710537",
+        "https://www.loc.gov/item/11535538"
+      ],
+      "other_control_numbers": [
+        "11535538"
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-USZ62-100170 (b&w film copy neg.)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/cph.3c00170"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00100/3c00170_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00100/3c00170r.jpg",
+      "sort_date": "1916",
+      "source_created": "1990-07-03T00:00:00Z",
+      "source_modified": "2019-10-15T08:17:51Z",
+      "subject_headings": [
+        "Cats--1910-1920."
+      ],
+      "subjects": [
+        "Cats--1910-1920"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00100/3c00170_150px.jpg",
+      "title": "The Cat"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "90710537",
+    "link": "https://www.loc.gov/pictures/item/90710537/",
+    "marc": "https://www.loc.gov/pictures/item/90710537/marc/",
+    "medium": [
+      "1 photomechanical print : photogravure."
+    ],
+    "medium_brief": "1 photomechanical print :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2019-10-22T05:55:54Z",
+    "notes": [
+      "Illus. in: Camera Work, no. 48, October 1916, plate I.",
+      "Title from item."
+    ],
+    "number": [
+      "http://www.loc.gov/item/90710537",
+      "2019-10-15t08:17:51",
+      "http://www.loc.gov/item/11535538",
+      "90710537"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/11535538",
+      "http://www.loc.gov/item/90710537"
+    ],
+    "number_lccn": [
+      "90710537"
+    ],
+    "number_source_modified": [
+      "2019-10-15t08:17:51"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "11535538"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/90710537/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/90710537/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/90710537/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 110443,
+        "title": "miscellaneous items in high demand",
+        "url": "https://www.loc.gov/search/?fa=partof:miscellaneous+items+in+high+demand&fo=json"
+      },
+      {
+        "count": 909541,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163271,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1905878,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=cph&pk=90710537&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-USZ62-100170 (b&w film copy neg.)",
+    "reproductions": [],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/cph.3c00170"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from b&w film copy neg.",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00100/3c00170_150px.jpg",
+        "url": "https://www.loc.gov/resource/cph.3c00170/"
+      }
+    ],
+    "rights": [],
+    "rights_advisory": "No known restrictions on publication.",
+    "rights_information": "No known restrictions on publication.",
+    "score": 19.475159,
+    "shard": "00",
+    "shelf_id": "Illus. in TR1.C5 1916/1917 (Case X) [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1916",
+    "source_created": "1990-07-03T00:00:00Z",
+    "source_modified": "2019-10-15T08:17:51Z",
+    "subject": [
+      "cats",
+      "photogravures",
+      "periodical illustrations"
+    ],
+    "subject_headings": [
+      "Cats--1910-1920"
+    ],
+    "subjects": [
+      {
+        "cats": "https://www.loc.gov/search/?fa=subject:cats&fo=json"
+      },
+      {
+        "periodical illustrations": "https://www.loc.gov/search/?fa=subject:periodical+illustrations&fo=json"
+      },
+      {
+        "photogravures": "https://www.loc.gov/search/?fa=subject:photogravures&fo=json"
+      }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00100/3c00170_150px.jpg",
+    "timestamp": "2022-05-02T11:33:46.526Z",
+    "title": "The Cat",
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/90710537/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/cph.3c26855/",
+        "http://www.loc.gov/item/00652029/",
+        "https://hdl.loc.gov/loc.pnp/cph.3c26855",
+        "http://lccn.loc.gov/00652029",
+        "https://www.loc.gov/pictures/item/00652029/",
+        "http://www.loc.gov/pictures/item/00652029/",
+        "https://www.loc.gov/pictures/collection/cph/item/00652029/",
+        "http://www.loc.gov/pictures/collection/cph/item/00652029/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "brooks, charlotte"
+      ],
+      "date": "1958-01-01",
+      "dates": [
+        "1958"
+      ],
+      "description": [
+        "Shows five photographs of referendum vote on fluoridation in New Canaan, Connecticut: Dr. Charlotte Brown, New Canaan health director, and friends at town hall, Dr. Brown and her child, and profluoridationists entering voting booth."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T04:39:34.800Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-08",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-08",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00652029/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c26000/3c26800/3c26855_150px.jpg#h=150&w=121",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c26000/3c26800/3c26855t.gif#h=150&w=121",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c26000/3c26800/3c26855r.jpg#h=640&w=516",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c26000/3c26800/3c26855v.jpg#h=1024&w=825"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new canaan",
+        "connecticut"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/00652029",
+        "00652029",
+        "http://www.loc.gov/item/12159203",
+        "2014-03-21t13:11:11",
+        "2021-09-15t15:59:52"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "miscellaneous items in high demand",
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 27.27071,
+      "shelf_id": "LOOK COLL. (Suppl. Archives) [item]",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "new canaan",
+        "women",
+        "political activity",
+        "connecticut",
+        "voting",
+        "referendums",
+        "periodical illustrations",
+        "halftone photomechanical prints"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "[Page from a LOOK magazine article titled \"Fluoridation: Why all the controversy?\"]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/00652029/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/cph.3b06606/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02944",
+        "http://www.loc.gov/resource/ppmsca.02944/",
+        "http://www.loc.gov/item/2002712165/",
+        "http://lccn.loc.gov/2002712165",
+        "https://hdl.loc.gov/loc.pnp/cph.3b06606",
+        "https://www.loc.gov/pictures/item/2002712165/",
+        "http://www.loc.gov/pictures/item/2002712165/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002712165/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002712165/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "johnson, charles howard"
+      ],
+      "date": "1890-01-01",
+      "dates": [
+        "1890"
+      ],
+      "description": [
+        "Woman in graduation robes sleeping at desk, as pots, pans, and other household utensils on legs walk threateningly towards her."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:18:37.162Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-10",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-10",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002712165/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02944_150px.jpg#h=92&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02944t.gif#h=92&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02944r.jpg#h=391&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02944v.jpg#h=625&w=1024"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "domestic life",
+        "education"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/2002712165",
+        "2004-02-06t08:21:01",
+        "2002712165",
+        "http://www.loc.gov/item/12860835"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "microform reading room",
+        "miscellaneous items in high demand",
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 27.27071,
+      "shelf_id": "Illus. in Microfilm 05422 no. 500-532 AP",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "lithographs",
+        "women",
+        "cartoons (commentary)",
+        "domestic life",
+        "cooking utensils",
+        "periodical illustrations",
+        "education",
+        "housework"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "For the benefit of the girl about to graduate",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002712165/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2002712170/",
+        "http://lccn.loc.gov/2002712170",
+        "https://hdl.loc.gov/loc.pnp/cph.3a45765",
+        "http://www.loc.gov/resource/cph.3a45765/",
+        "https://www.loc.gov/pictures/item/2002712170/",
+        "http://www.loc.gov/pictures/item/2002712170/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002712170/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002712170/"
+      ],
+      "campaigns": [],
+      "date": "1789-01-01",
+      "dates": [
+        "1789"
+      ],
+      "description": [
+        "Allegorical figure of America as a young woman surrounded by shield with eagle, globe, and books as Apollo with a lyre points to the Temple of Fame."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:18:37.162Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-06",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-06",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002712170/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a45000/3a45700/3a45765_150px.jpg#h=150&w=92",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a45000/3a45700/3a45765t.gif#h=150&w=93",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a45000/3a45700/3a45765r.jpg#h=640&w=395"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12860895",
+        "http://www.loc.gov/item/2002712170",
+        "2002712170",
+        "2005-07-26t09:23:00"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "rare book and special collections division",
+        "miscellaneous items in high demand",
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 27.27071,
+      "shelf_id": "Illus. in AP2.A2 U6",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "patriotism",
+        "allegorical prints",
+        "women",
+        "apollo (greek deity)",
+        "etchings",
+        "periodical illustrations",
+        "frontispieces"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "America! With peace and freedom blest",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002712170/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02920",
+        "http://www.loc.gov/resource/ppmsca.02920/",
+        "http://www.loc.gov/item/2002712190/",
+        "http://lccn.loc.gov/2002712190",
+        "https://www.loc.gov/pictures/item/2002712190/",
+        "http://www.loc.gov/pictures/item/2002712190/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002712190/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002712190/"
+      ],
+      "campaigns": [],
+      "date": "1911-01-01",
+      "dates": [
+        "1911"
+      ],
+      "description": [
+        "Line of women standing at a counter, probably working as \"trimmers of trimmings\" separating the lean from fat, in the fresh pork department of the the Chicago stockyards as male supervisors watch."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:18:37.162Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-08",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-08",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002712190/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02920_150px.jpg#h=94&w=150"
+      ],
+      "index": 4,
+      "language": [
+        "english",
+        "french"
+      ],
+      "location": [
+        "illinois",
+        "chicago"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12873674",
+        "2002712190",
+        "2004-09-18t11:24:17"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "miscellaneous items in high demand",
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 27.27071,
+      "shelf_id": "Illus. in E168 .H948",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "women",
+        "employment",
+        "stockyards",
+        "book illustrations",
+        "illinois",
+        "chicago",
+        "periodical illustrations",
+        "meat industry",
+        "halftone photomechanical prints"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "[Les stockyards--Preparation de la chair à saucisse]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002712190/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "http://www.loc.gov/item/2002716751/",
+        "http://lccn.loc.gov/2002716751",
+        "http://www.loc.gov/resource/ppmsca.02885/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02885",
+        "https://www.loc.gov/pictures/item/2002716751/",
+        "http://www.loc.gov/pictures/item/2002716751/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002716751/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002716751/"
+      ],
+      "campaigns": [],
+      "date": "1943-01-01",
+      "dates": [
+        "1943"
+      ],
+      "description": [
+        "Advertisement for Camel cigarettes showing a Navy officer and a woman with cigarettes, and two scenes of a sailor and his girlfriend and one of the girlfriend gossiping with friends. Includes text that gives advice on what a girlfriend of a sailor should or should not say."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:19:55.674Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-15",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-15",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002716751/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02885_150px.jpg#h=150&w=117"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12874351",
+        "2011-03-16t18:53:21",
+        "2002716751"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "miscellaneous items in high demand",
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 27.27071,
+      "shelf_id": "Illus. in AP2 .S2",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "color",
+        "women",
+        "cigarettes",
+        "advertisements",
+        "navy",
+        "smoking",
+        "periodical illustrations",
+        "united states",
+        "people",
+        "halftone photomechanical prints"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "[Do remember Camels are first in the service]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002716751/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02883",
+        "http://lccn.loc.gov/2002716754",
+        "http://www.loc.gov/item/2002716754/",
+        "http://www.loc.gov/resource/ppmsca.02883/",
+        "https://www.loc.gov/pictures/item/2002716754/",
+        "http://www.loc.gov/pictures/item/2002716754/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002716754/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002716754/"
+      ],
+      "campaigns": [],
+      "date": "1867-01-01",
+      "dates": [
+        "1867"
+      ],
+      "description": [
+        "Masthead, text of story and image of woman swinging ax at wolf, which is attacking her husband, near Lexington, Michigan in 1859."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:19:55.674Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-02",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002716754/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02883_150px.jpg#h=150&w=97",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02883t.gif#h=150&w=98",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02883r.jpg#h=640&w=416",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02883v.jpg#h=1024&w=665"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "michigan",
+        "lexington"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12873719",
+        "2002716754",
+        "2003-12-15t15:52:39"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "miscellaneous items in high demand",
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 27.27071,
+      "shelf_id": "Illus. in AP200 .F65",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "frontier & pioneer life",
+        "women",
+        "animal attacks",
+        "wood engravings",
+        "michigan",
+        "magazine covers",
+        "lexington",
+        "wolves",
+        "periodical illustrations"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "Deadly attack of a wolf upon a man, and heroic conduct of the man's wife",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002716754/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "cph",
+      "catalog-split-00",
+      "catalog",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-00",
+      "main-catalog",
+      "awhbib",
+      "catalog-split-08",
+      "american-womens-history",
+      "main-catalog-split-08",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "wdlpartner",
+      "world-digital-library-partners",
+      "cfr107",
+      "code-of-federal-regulations-batch-4",
+      "cfr109",
+      "code-of-federal-regulations-batch-5",
+      "cfr106",
+      "code-of-federal-regulations-batch-3",
+      "cfr115",
+      "code-of-federal-regulations-batch-8"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 25,
+    "delimiter": null,
+    "digital_id": null,
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 1.6345744132995605,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": "90710537/",
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "is_partial": true,
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/item/90710537/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/item/90710537/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "shards": [
+      "00"
+    ],
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "layouts/item/layout",
+    "timestamp": 1795113653.7013607,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=cph&pk=90710537&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2021668043/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_14291/",
+        "http://www.loc.gov/resource/wdl.14291/",
+        "http://lccn.loc.gov/2021668043",
+        "https://hdl.loc.gov/loc.wdl/wdl.14291"
+      ],
+      "campaigns": [],
+      "date": "1800-01-01",
+      "dates": [
+        "1800"
+      ],
+      "description": [
+        "This manuscript containing fine paintings of cats is in the format of a samut khoi (Thai folding book) with 12 folios, which open from top to bottom. It was produced in the 19th century in central Thailand. Folding books were usually made from the bark of mulberry trees; minerals, plant liquids, and occasionally materials imported from China and Europe were used as paints. Sometimes the paper was blackened with lampblack or lacquer to make the paper stronger and more resistant to damage by insects or humidity. Such books were mainly used for the production of non-religious manuscripts in central Thailand. The rather short captions give descriptions of the features of different types of cats that were known in Siam (present-day Thailand). For each type of cat there is also a note explaining what effect keeping this cat might have on its owner. Unfortunately, as is often the case with Thai manuscripts, no author name, illustrator name, or date is given in the manuscript. In 19th century Siam, there was a tradition of producing treatises on animals that  played important roles at the royal court and in monasteries. Among such were, first of all, elephants, particularly albinos, but also horses and cats. The breeding of the famous Siamese cats was originally reserved for the royal family. Certain cats also were believed to be the \"keepers\" of Buddhist temples, which resulted in these cats being closely guarded and highly revered. There was a strong belief that certain types of cats could bring good luck, prosperity, or health to the owner, whereas other types of cats were regarded as unlucky and to be avoided. For example, a white cat with nine black spots, auspicious green eyes, and a strong and beautiful voice was regarded as a lucky cat. It was said that however poor the owner of this cat might be, he or she would become a respected person and gain a high social status. The manuscript was brought to the British Library in February 2011 by the wife of an elderly manuscripts collector in the United Kingdom. The manuscript could easily be identified as a treatise on cats, similar to a manuscript already in the library's Thai collections (Or 16008). The significant difference between the two manuscripts is that the illustrations in this item are watercolor paintings on cream-colored paper, whereas the other manuscript contains drawings in white chalk on blackened paper."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T05:37:07.356Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-00",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-00",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021668043/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:6.25/0/default.jpg#h=270&w=407",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:12.5/0/default.jpg#h=541&w=814",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:25/0/default.jpg#h=1082&w=1628",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:50/0/default.jpg#h=2165&w=3257",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:100/0/default.jpg#h=4330&w=6514"
+      ],
+      "index": 1,
+      "language": [
+        "thai"
+      ],
+      "location": [
+        "thailand"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021668043",
+        "2021-06-01t15:58:38"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "world digital library - partner items",
+        "catalog",
+        "world digital library",
+        "the british library"
+      ],
+      "score": 8.049566,
+      "shelf_id": "http://lccn.loc.gov/2021668043",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "buddhism",
+        "1800 to 1899",
+        "cat breeds",
+        "cats",
+        "folklore",
+        "thailand"
+      ],
+      "timestamp": "2022-09-11T21:39:50.105Z",
+      "title": "Treatise on Cats.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021668043/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/cfr1974025-T9CIIIP355/",
+        "http://www.loc.gov/resource/cfr.cfr1974025-T9CIIIP355/",
+        "http://www.loc.gov/item/cfr.cfr1974025-T9CIIIP355/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "national archives and records administration"
+      ],
+      "date": "1974-01-01",
+      "dates": [
+        "1974"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-05-24T20:17:08.950Z",
+      "group": [
+        "cfr107",
+        "code-of-federal-regulations-batch-4"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/cfr1974025-T9CIIIP355/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/cfr/cf/r1/97/40/25/-T/9C/II/IP/35/5/cfr1974025-T9CIIIP355/cfr1974025-T9CIIIP355.gif#h=150&w=100"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "code of federal regulations: title 9: animals and animal products",
+        "code of federal regulations: 1974 revision",
+        "code of federal regulations",
+        "law library of congress"
+      ],
+      "score": 8.049566,
+      "shelf_id": "Call Number: KF70.A3 Series: Title 9: Animals And Animal Products Series: 1974 Revision",
+      "subject": [
+        "government documents",
+        "periodical",
+        "animals",
+        "government",
+        "law library",
+        "agricultural research",
+        "cats",
+        "dogs",
+        "animal practices",
+        "code of federal regulations",
+        "law",
+        "administrative law and regulatory procedures",
+        "united states",
+        "u.s. department of agriculture (u.s.d.a.)",
+        "executive agencies"
+      ],
+      "timestamp": "2022-03-22T23:45:51.756Z",
+      "title": "Code of Federal Regulations: Certified Products For Dogs, Cats, And Other Carnivora; Inspection, Certification, And Identification As To Class, Quality, Quantity, And Condition, 9 C.F.R. (1974)",
+      "url": "https://www.loc.gov/item/cfr1974025-T9CIIIP355/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/cfr1976023-T9CIIIP355/",
+        "http://www.loc.gov/resource/cfr.cfr1976023-T9CIIIP355/",
+        "http://www.loc.gov/item/cfr.cfr1976023-T9CIIIP355/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "national archives and records administration"
+      ],
+      "date": "1976-01-01",
+      "dates": [
+        "1976"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-05-25T15:30:03.461Z",
+      "group": [
+        "cfr109",
+        "code-of-federal-regulations-batch-5"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/cfr1976023-T9CIIIP355/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/cfr/cf/r1/97/60/23/-T/9C/II/IP/35/5/cfr1976023-T9CIIIP355/cfr1976023-T9CIIIP355.gif#h=150&w=100"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "code of federal regulations: title 9: animals and animal products",
+        "code of federal regulations",
+        "law library of congress",
+        "code of federal regulations: 1976 edition"
+      ],
+      "score": 8.049566,
+      "shelf_id": "Call Number: KF70.A3 Series: Title 9: Animals And Animal Products Series: 1976 Edition",
+      "subject": [
+        "government documents",
+        "periodical",
+        "animals",
+        "government",
+        "law library",
+        "agricultural research",
+        "cats",
+        "dogs",
+        "animal practices",
+        "code of federal regulations",
+        "law",
+        "administrative law and regulatory procedures",
+        "united states",
+        "u.s. department of agriculture (u.s.d.a.)",
+        "executive agencies"
+      ],
+      "timestamp": "2022-03-22T23:37:31.547Z",
+      "title": "Code of Federal Regulations: Certified Products For Dogs, Cats, And Other Carnivora; Inspection, Certification, And Identification As To Class, Quality, Quantity, And Condition, 9 C.F.R. (1976)",
+      "url": "https://www.loc.gov/item/cfr1976023-T9CIIIP355/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/cfr1971025-T9CIIIP355/",
+        "http://www.loc.gov/resource/cfr.cfr1971025-T9CIIIP355/",
+        "http://www.loc.gov/item/cfr.cfr1971025-T9CIIIP355/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "national archives and records administration"
+      ],
+      "date": "1971-01-01",
+      "dates": [
+        "1971"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-05-24T18:38:37.598Z",
+      "group": [
+        "cfr106",
+        "code-of-federal-regulations-batch-3"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/cfr1971025-T9CIIIP355/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/cfr/cf/r1/97/10/25/-T/9C/II/IP/35/5/cfr1971025-T9CIIIP355/cfr1971025-T9CIIIP355.gif#h=150&w=100"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "code of federal regulations: title 9: animals and animal products",
+        "code of federal regulations: 1971 revision",
+        "code of federal regulations",
+        "law library of congress"
+      ],
+      "score": 8.049566,
+      "shelf_id": "Call Number: KF70.A3 Series: Title 9: Animals And Animal Products Series: 1971 Revision",
+      "subject": [
+        "government documents",
+        "periodical",
+        "animals",
+        "government",
+        "law library",
+        "agricultural research",
+        "cats",
+        "dogs",
+        "animal practices",
+        "code of federal regulations",
+        "law",
+        "administrative law and regulatory procedures",
+        "united states",
+        "u.s. department of agriculture (u.s.d.a.)",
+        "executive agencies"
+      ],
+      "timestamp": "2022-03-22T23:33:19.379Z",
+      "title": "Code of Federal Regulations: Certified Products For Dogs, Cats, And Other Carnivora; Inspection, Certification, And Identification As To Class, Quality, Quantity, And Condition, 9 C.F.R. (1971)",
+      "url": "https://www.loc.gov/item/cfr1971025-T9CIIIP355/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/cfr1985024-T9CIIIP355/",
+        "http://www.loc.gov/resource/cfr.cfr1985024-T9CIIIP355/",
+        "http://www.loc.gov/item/cfr.cfr1985024-T9CIIIP355/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "national archives and records administration"
+      ],
+      "date": "1985-01-01",
+      "dates": [
+        "1985"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-05-25T18:14:55.641Z",
+      "group": [
+        "cfr115",
+        "code-of-federal-regulations-batch-8"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/cfr1985024-T9CIIIP355/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/cfr/cf/r1/98/50/24/-T/9C/II/IP/35/5/cfr1985024-T9CIIIP355/cfr1985024-T9CIIIP355.gif#h=150&w=100"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "code of federal regulations: title 9: animals and animal products",
+        "code of federal regulations: 1985 revision",
+        "code of federal regulations",
+        "law library of congress"
+      ],
+      "score": 8.049566,
+      "shelf_id": "Call Number: KF70.A3 Series: Title 9: Animals And Animal Products Series: 1985 Revision",
+      "subject": [
+        "government documents",
+        "periodical",
+        "animals",
+        "government",
+        "law library",
+        "agricultural research",
+        "cats",
+        "dogs",
+        "animal practices",
+        "code of federal regulations",
+        "law",
+        "administrative law and regulatory procedures",
+        "united states",
+        "u.s. department of agriculture (u.s.d.a.)",
+        "executive agencies"
+      ],
+      "timestamp": "2022-03-23T00:38:36.177Z",
+      "title": "Code of Federal Regulations: Certified Products For Dogs, Cats, And Other Carnivora; Inspection, Certification, And Identification As To Class, Quality, Quantity, And Condition, 9 C.F.R. (1985)",
+      "url": "https://www.loc.gov/item/cfr1985024-T9CIIIP355/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/cfr1986024-T9CIIIP355/",
+        "http://www.loc.gov/resource/cfr.cfr1986024-T9CIIIP355/",
+        "http://www.loc.gov/item/cfr.cfr1986024-T9CIIIP355/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "national archives and records administration"
+      ],
+      "date": "1986-01-01",
+      "dates": [
+        "1986"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-05-25T18:23:38.050Z",
+      "group": [
+        "cfr115",
+        "code-of-federal-regulations-batch-8"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/cfr1986024-T9CIIIP355/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/cfr/cf/r1/98/60/24/-T/9C/II/IP/35/5/cfr1986024-T9CIIIP355/cfr1986024-T9CIIIP355.gif#h=150&w=100"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "code of federal regulations: title 9: animals and animal products",
+        "code of federal regulations",
+        "code of federal regulations: 1986 revision",
+        "law library of congress"
+      ],
+      "score": 8.049566,
+      "shelf_id": "Call Number: KF70.A3 Series: Title 9: Animals And Animal Products Series: 1986 Revision",
+      "subject": [
+        "government documents",
+        "periodical",
+        "animals",
+        "government",
+        "law library",
+        "agricultural research",
+        "cats",
+        "dogs",
+        "animal practices",
+        "code of federal regulations",
+        "law",
+        "administrative law and regulatory procedures",
+        "united states",
+        "u.s. department of agriculture (u.s.d.a.)",
+        "executive agencies"
+      ],
+      "timestamp": "2022-03-23T01:05:12.280Z",
+      "title": "Code of Federal Regulations: Certified Products For Dogs, Cats, And Other Carnivora; Inspection, Certification, And Identification As To Class, Quality, Quantity, And Condition, 9 C.F.R. (1986)",
+      "url": "https://www.loc.gov/item/cfr1986024-T9CIIIP355/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \ndisplay only as thumbnails outside the Library of Congress because of rights \nconsiderations, but you have access to larger size images on site.)\n</p>\n\n<p>  \nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n\n<p> \n<ol>\n<p>\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \npartially depend on whether it was made from the original or an \nintermediate such as a copy negative or transparency. If the Reproduction \nNumber field above includes a reproduction number that starts with \nLC-DIG..., then there is a digital image that was made directly \nfrom the original and is of sufficient resolution for most publication\n purposes.\n</li> \n</p>\n\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \nYou can use the reproduction number to purchase a copy from Duplication \nServices.  It will be made from the source listed in the parentheses after\n the number.  \n<p> \nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \n desire a copy showing color or tint (assuming the original has any), \n you can generally purchase a quality copy of the original in color by \n citing the Call Number listed above and including the catalog record \n (&quot;About This Item&quot;) with your request.\n </p>\n</li>\n\n<li><strong>If there is no information listed in the Reproduction Number field \nabove:</strong> You can generally purchase a quality copy through \nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n your request.\n</li>\n</ol>\n</p>\n\n<p> \nPrice lists, contact information, and order forms are available on the\n <a href=\"//www.loc.gov/duplicationservices/\">Duplication Services Web site</a>.  \n</p>\n\n\n\n",
+  "resources": [
+    {
+      "caption": "digital file from b&w film copy neg.",
+      "files": [
+        [
+          {
+            "height": 0,
+            "levels": 1,
+            "mimetype": "image/tiff",
+            "size": 13494244,
+            "url": "https://tile.loc.gov/storage-services/master/pnp/cph/3c00000/3c00000/3c00100/3c00170u.tif",
+            "width": 0
+          },
+          {
+            "height": 150,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 4873,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00100/3c00170_150px.jpg",
+            "width": 121
+          },
+          {
+            "height": 150,
+            "levels": 1,
+            "mimetype": "image/gif",
+            "size": 19918,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00100/3c00170t.gif",
+            "width": 121
+          },
+          {
+            "height": 640,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 43004,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00100/3c00170r.jpg",
+            "width": 515
+          },
+          {
+            "height": 1024,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 138130,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00100/3c00170v.jpg",
+            "width": 824
+          }
+        ]
+      ],
+      "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c00000/3c00100/3c00170_150px.jpg",
+      "url": "https://www.loc.gov/resource/cph.3c00170/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1795113655336,
+  "unrestricted": true
+}

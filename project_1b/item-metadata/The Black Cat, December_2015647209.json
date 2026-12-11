@@ -1,0 +1,1407 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "() <cite>The Black Cat, December</cite>. ,. [United states: publisher not identified] [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2015647209/.",
+    "chicago": "<cite>The Black Cat, December</cite>. ,. [United states: publisher not identified] Photograph. https://www.loc.gov/item/2015647209/.",
+    "mla": "<cite>The Black Cat, December</cite>. [United states: publisher not identified] Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2015647209/&gt;."
+  },
+  "item": {
+    "_version_": 1730885272558632960,
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/2015647209/",
+      "http://www.loc.gov/item/2015647209/",
+      "http://www.loc.gov/pictures/item/2015647209/",
+      "https://www.loc.gov/pictures/collection/pos/item/2015647209/",
+      "http://www.loc.gov/pictures/collection/pos/item/2015647209/",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.43507",
+      "http://www.loc.gov/resource/ppmsca.43507/",
+      "http://lccn.loc.gov/2015647209"
+    ],
+    "call_number": "POS - US .U52, no. 3 (B size) [P&P]",
+    "campaigns": [],
+    "control_number": "",
+    "created": "2019-10-22T06:36:47Z",
+    "created_published": [
+      "[United States] : [publisher not identified], [between 1890 and 1900]"
+    ],
+    "created_published_date": "[between 1890 and 1900]",
+    "date": "1890-01-01",
+    "dates": [
+      {
+        "1890": "https://www.loc.gov/search/?dates=1890/1890&fo=json"
+      }
+    ],
+    "description": [
+      "1 print : color ; sheet 30 x 24 cm (poster format) | Poster shows a black cat wearing a collar with a \"5 cents\" charm as the cover illustration for The Black Cat for December."
+    ],
+    "digital_id": [
+      "ppmsca 43507 //hdl.loc.gov/loc.pnp/ppmsca.43507"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-09-01T22:02:59.625Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/pos/item/2015647209/#pos",
+      "http://lccn.loc.gov/2015647209#catalog-split-04"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Book & magazine posters--American--1890-1900."
+    ],
+    "genre": [
+      "Book & magazine posters--American--1890-1900"
+    ],
+    "group": [
+      "pos",
+      "catalog-split-04",
+      "catalog",
+      "artist-posters",
+      "main-catalog-split-04",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2015647209/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43507_150px.jpg#h=150&w=119",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43507r.jpg#h=640&w=509",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43507v.jpg#h=1024&w=814"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "POS - US .U52, no. 3 (B size) [P&P]",
+      "control_number": "2015647209",
+      "created": "2019-10-22T06:36:47Z",
+      "created_published": "[United States] : [publisher not identified], [between 1890 and 1900]",
+      "created_published_date": "[between 1890 and 1900]",
+      "date": "[between 1890 and 1900]",
+      "digital_id": [
+        "ppmsca 43507 //hdl.loc.gov/loc.pnp/ppmsca.43507"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Book%20%26%20magazine%20posters--American--1890-1900.&co=pos",
+          "title": "Book & magazine posters--American--1890-1900."
+        }
+      ],
+      "genre": [
+        "Book & magazine posters--American--1890-1900"
+      ],
+      "id": "2015647209",
+      "language": [
+        "eng"
+      ],
+      "link": "https://www.loc.gov/pictures/item/2015647209/",
+      "marc": "https://www.loc.gov/pictures/item/2015647209/marc/",
+      "medium": [
+        "1 print : color ; sheet 30 x 24 cm (poster format)"
+      ],
+      "medium_brief": "1 print :",
+      "mediums": [
+        "1 print : color ; sheet 30 x 24 cm (poster format)"
+      ],
+      "modified": "2019-10-22T06:36:47Z",
+      "notes": [
+        "Title from item.",
+        "Date of publication supplied by Library staff.",
+        "Artist not identified.",
+        "Forms part of the Artist poster filing series (Library of Congress)",
+        "Promotional goal: U.S. D41. 189-"
+      ],
+      "other_control_numbers": [
+        "18599659"
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-ppmsca-43507 (digital file from original item)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/ppmsca.43507"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43507_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43507r.jpg",
+      "sort_date": "1890",
+      "source_created": "2015-05-01T00:00:00Z",
+      "source_modified": "2019-10-15T08:07:58Z",
+      "subject_headings": [
+        "Cats--1890-1900."
+      ],
+      "subjects": [
+        "Cats--1890-1900"
+      ],
+      "summary": "Poster shows a black cat wearing a collar with a \"5 cents\" charm as the cover illustration for The Black Cat for December.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43507_150px.jpg",
+      "title": "The Black Cat, December"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2015647209",
+    "link": "https://www.loc.gov/pictures/item/2015647209/",
+    "marc": "https://www.loc.gov/pictures/item/2015647209/marc/",
+    "medium": [
+      "1 print : color ; sheet 30 x 24 cm (poster format)"
+    ],
+    "medium_brief": "1 print :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2019-10-22T06:36:47Z",
+    "notes": [
+      "Title from item.",
+      "Date of publication supplied by Library staff.",
+      "Artist not identified.",
+      "Forms part of the Artist poster filing series (Library of Congress)",
+      "Promotional goal: U.S. D41. 189-"
+    ],
+    "number": [
+      "http://www.loc.gov/item/18599659",
+      "2019-10-15t08:07:58",
+      "2015647209",
+      "sheet"
+    ],
+    "number_carrier_type": [
+      "sheet"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/18599659"
+    ],
+    "number_lccn": [
+      "2015647209"
+    ],
+    "number_source_modified": [
+      "2019-10-15t08:07:58"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "18599659"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2015647209/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2015647209/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2015647209/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 4410,
+        "title": "posters: artist posters",
+        "url": "https://www.loc.gov/collections/artists-posters/?fo=json"
+      },
+      {
+        "count": 909541,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163271,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1905878,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=pos&pk=2015647209&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-ppmsca-43507 (digital file from original item)",
+    "reproductions": [],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/ppmsca.43507"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from original item",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43507_150px.jpg",
+        "url": "https://www.loc.gov/resource/ppmsca.43507/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/426_arti.html\">Artist Posters - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication.",
+    "rights_information": "No known restrictions on publication.",
+    "score": 19.475159,
+    "shard": "00",
+    "shelf_id": "POS - US .U52, no. 3 (B size) [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1890",
+    "source_created": "2015-05-01T00:00:00Z",
+    "source_modified": "2019-10-15T08:07:58Z",
+    "subject": [
+      "american",
+      "book & magazine posters",
+      "cats"
+    ],
+    "subject_headings": [
+      "Cats--1890-1900"
+    ],
+    "subjects": [
+      {
+        "american": "https://www.loc.gov/search/?fa=subject:american&fo=json"
+      },
+      {
+        "book & magazine posters": "https://www.loc.gov/search/?fa=subject:book+%26+magazine+posters&fo=json"
+      },
+      {
+        "cats": "https://www.loc.gov/search/?fa=subject:cats&fo=json"
+      }
+    ],
+    "summary": "Poster shows a black cat wearing a collar with a \"5 cents\" charm as the cover illustration for The Black Cat for December.",
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43507_150px.jpg",
+    "timestamp": "2022-04-23T08:00:28.863Z",
+    "title": "The Black Cat, December",
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2015647209/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/93513098/",
+        "https://hdl.loc.gov/loc.pnp/cph.3d01858",
+        "http://www.loc.gov/resource/cph.3d01858/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b52933",
+        "http://lccn.loc.gov/93513098",
+        "http://www.loc.gov/resource/cph.3b52933/",
+        "https://www.loc.gov/pictures/item/93513098/",
+        "http://www.loc.gov/pictures/item/93513098/",
+        "https://www.loc.gov/pictures/collection/pos/item/93513098/",
+        "http://www.loc.gov/pictures/collection/pos/item/93513098/"
+      ],
+      "campaigns": [],
+      "date": "1896-01-01",
+      "dates": [
+        "1896"
+      ],
+      "description": [
+        "Woman holding lily."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-22T11:25:53.599Z",
+      "group": [
+        "awhbib",
+        "pos",
+        "catalog-split-06",
+        "catalog",
+        "american-womens-history",
+        "artist-posters",
+        "main-catalog-split-06",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/93513098/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52900/3b52933_150px.jpg#h=150&w=107",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52900/3b52933t.gif#h=150&w=107",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52900/3b52933r.jpg#h=640&w=457"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/93513098",
+        "2017-10-15t12:55:17",
+        "93513098",
+        "http://www.loc.gov/item/11624015"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "posters: artist posters",
+        "catalog",
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 37.275078,
+      "shelf_id": "POS - US .D49, no. 5",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "easter",
+        "color",
+        "women",
+        "book & magazine posters",
+        "lithographs",
+        "lilies",
+        "american",
+        "newspapers",
+        "advertisements"
+      ],
+      "timestamp": "2022-12-10T04:46:40.769Z",
+      "title": "The New York Times. Easter. The model of decent and dignified journalism",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/93513098/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2006675104/",
+        "http://www.loc.gov/item/2006675104/",
+        "http://www.loc.gov/pictures/item/2006675104/",
+        "https://www.loc.gov/pictures/collection/pos/item/2006675104/",
+        "http://www.loc.gov/pictures/collection/pos/item/2006675104/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g13166",
+        "http://www.loc.gov/resource/cph.3g13166/",
+        "http://lccn.loc.gov/2006675104"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "penfield, edward"
+      ],
+      "date": "1895-01-01",
+      "dates": [
+        "1895"
+      ],
+      "description": [
+        "1 print (poster) : lithograph, color ; 38 x 24 cm. | Poster show two black cats  and a red windmill."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:52.102Z",
+      "group": [
+        "pos",
+        "catalog-split-15",
+        "catalog",
+        "artist-posters",
+        "main-catalog-split-15",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2006675104/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g13000/3g13100/3g13166_150px.jpg#h=150&w=120",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g13000/3g13100/3g13166t.gif#h=150&w=120",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g13000/3g13100/3g13166r.jpg#h=640&w=513",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g13000/3g13100/3g13166v.jpg#h=1024&w=821"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/14217861",
+        "2017-10-14t18:43:38",
+        "2006675104"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "posters: artist posters",
+        "prints & photographs online catalog (library of congress)",
+        "prints and photographs division"
+      ],
+      "score": 25.948177,
+      "shelf_id": "POS - US .P452, no. 1 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "color",
+        "book & magazine posters",
+        "cats",
+        "lithographs",
+        "windmills",
+        "american",
+        "advertisements"
+      ],
+      "timestamp": "2022-04-23T07:50:34.817Z",
+      "title": "About Paris, by Richard Harding Davis, illustrated by O.D. Gibson",
+      "url": "https://www.loc.gov/item/2006675104/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2015647208/",
+        "http://www.loc.gov/item/2015647208/",
+        "http://www.loc.gov/pictures/item/2015647208/",
+        "https://www.loc.gov/pictures/collection/pos/item/2015647208/",
+        "http://www.loc.gov/pictures/collection/pos/item/2015647208/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.43506",
+        "http://www.loc.gov/resource/ppmsca.43506/",
+        "http://lccn.loc.gov/2015647208"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "murphy, nelly littlehale"
+      ],
+      "date": "1896-01-01",
+      "dates": [
+        "1896"
+      ],
+      "description": [
+        "1 print : color ; sheet 23 x 15 cm (poster format) | Poster shows a rabbit and black cat playing banjos together as the cover illustration for The Black Cat for March."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:59.625Z",
+      "group": [
+        "pos",
+        "catalog-split-03",
+        "catalog",
+        "artist-posters",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2015647208/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43506_150px.jpg#h=150&w=102",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43506r.jpg#h=640&w=435",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43506v.jpg#h=1024&w=695"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2015-10-22t16:47:31",
+        "http://www.loc.gov/item/18599628",
+        "2015647208",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "posters: artist posters",
+        "prints & photographs online catalog (library of congress)",
+        "prints and photographs division"
+      ],
+      "score": 25.948177,
+      "shelf_id": "POS - US .U52, no. 2 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "book & magazine posters",
+        "cats",
+        "rabbits",
+        "american",
+        "banjos",
+        "covers (illustration)"
+      ],
+      "timestamp": "2022-04-23T08:00:28.863Z",
+      "title": "The Black Cat, March, 1896",
+      "url": "https://www.loc.gov/item/2015647208/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2015647218/",
+        "http://www.loc.gov/item/2015647218/",
+        "http://www.loc.gov/pictures/item/2015647218/",
+        "https://www.loc.gov/pictures/collection/pos/item/2015647218/",
+        "http://www.loc.gov/pictures/collection/pos/item/2015647218/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.43516",
+        "http://www.loc.gov/resource/ppmsca.43516/",
+        "http://lccn.loc.gov/2015647218",
+        "http://lccn.loc.gov/2015655077",
+        "http://www.loc.gov/item/2015655077/"
+      ],
+      "campaigns": [],
+      "date": "1895-01-01",
+      "dates": [
+        "1895"
+      ],
+      "description": [
+        "1 print : color ; sheet 43 x 27 cm (poster format) | Poster shows a young woman wearing a black and gold dress tip-toeing through tall grass as the illustrated cover for The New York Sunday World."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:59.625Z",
+      "group": [
+        "pos",
+        "catalog-split-04",
+        "catalog",
+        "catalog-split-06",
+        "artist-posters",
+        "main-catalog-split-04",
+        "main-catalog",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2015647218/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43516_150px.jpg#h=150&w=96",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43516r.jpg#h=640&w=410",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43516v.jpg#h=1024&w=657"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2017-10-14t17:56:40",
+        "sheet",
+        "2015647218",
+        "2017-10-14t18:00:54",
+        "2015655077",
+        "http://www.loc.gov/item/18605885"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "posters: artist posters",
+        "prints & photographs online catalog (library of congress)",
+        "prints and photographs division"
+      ],
+      "score": 25.948177,
+      "shelf_id": "POS - US .U653, no. 1 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "new york sunday world",
+        "women",
+        "book & magazine posters",
+        "cats",
+        "american"
+      ],
+      "timestamp": "2022-04-23T08:00:28.863Z",
+      "title": "The New York Sunday World, Nov. 3rd",
+      "url": "https://www.loc.gov/item/2015647218/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2015647294/",
+        "http://www.loc.gov/item/2015647294/",
+        "http://www.loc.gov/pictures/item/2015647294/",
+        "https://www.loc.gov/pictures/collection/pos/item/2015647294/",
+        "http://www.loc.gov/pictures/collection/pos/item/2015647294/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.43456",
+        "http://www.loc.gov/resource/ppmsca.43456/",
+        "http://lccn.loc.gov/2015647294"
+      ],
+      "campaigns": [],
+      "date": "1895-01-01",
+      "dates": [
+        "1895"
+      ],
+      "description": [
+        "1 print : silkscreen, b&w and some color ; sheet 46 x 31 cm (poster format) | Poster shows a black cat and two skeletons dressed in white robes and sleep caps."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:59.625Z",
+      "group": [
+        "pos",
+        "catalog-split-08",
+        "catalog",
+        "artist-posters",
+        "main-catalog-split-08",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2015647294/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43400/43456_150px.jpg#h=150&w=101",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43400/43456r.jpg#h=640&w=433",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43400/43456v.jpg#h=1024&w=692"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2017-10-14t17:57:38",
+        "http://www.loc.gov/item/18649848",
+        "2015647294",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "posters: artist posters",
+        "prints & photographs online catalog (library of congress)",
+        "prints and photographs division"
+      ],
+      "score": 25.948177,
+      "shelf_id": "POS - US .S858, no. 2 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "american",
+        "skeletons",
+        "book & magazine posters",
+        "cats"
+      ],
+      "timestamp": "2022-04-23T08:00:28.863Z",
+      "title": "The New York Sunday World Sunday Dec. 29th great new year's number, 1895-6.",
+      "url": "https://www.loc.gov/item/2015647294/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2015647207/",
+        "http://www.loc.gov/item/2015647207/",
+        "http://www.loc.gov/pictures/item/2015647207/",
+        "https://www.loc.gov/pictures/collection/pos/item/2015647207/",
+        "http://www.loc.gov/pictures/collection/pos/item/2015647207/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.43505",
+        "http://www.loc.gov/resource/ppmsca.43505/",
+        "http://lccn.loc.gov/2015647207"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "murphy, nelly littlehale"
+      ],
+      "date": "1895-01-01",
+      "dates": [
+        "1895"
+      ],
+      "description": [
+        "1 print : color ; sheet 23 x 16 cm (poster format) | Poster shows a young woman sitting on a half moon, crowing a black cat with a laurel wreath as the cover illustration for The Black Cat for October."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:59.625Z",
+      "group": [
+        "pos",
+        "catalog-split-02",
+        "catalog",
+        "artist-posters",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2015647207/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43505_150px.jpg#h=150&w=105",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43505r.jpg#h=640&w=449",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43505v.jpg#h=1024&w=718"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/18599523",
+        "2015647207",
+        "2015-10-22t16:47:30",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "posters: artist posters",
+        "prints & photographs online catalog (library of congress)",
+        "prints and photographs division"
+      ],
+      "score": 25.948177,
+      "shelf_id": "POS - US .U52, no. 1 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "book & magazine posters",
+        "cats",
+        "american",
+        "young adults",
+        "covers (illustration)"
+      ],
+      "timestamp": "2022-04-23T08:00:28.863Z",
+      "title": "The Black Cat, October, 1895",
+      "url": "https://www.loc.gov/item/2015647207/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "pos",
+      "catalog-split-04",
+      "catalog",
+      "artist-posters",
+      "main-catalog-split-04",
+      "main-catalog",
+      "awhbib",
+      "catalog-split-06",
+      "american-womens-history",
+      "main-catalog-split-06",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "gdc/webcasts",
+      "cataloged-event-videos",
+      "cms",
+      "managed-content",
+      "wdlpartner",
+      "catalog-split-00",
+      "world-digital-library-partners",
+      "main-catalog-split-00",
+      "cfr107",
+      "code-of-federal-regulations-batch-4",
+      "cfr109",
+      "code-of-federal-regulations-batch-5"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 25,
+    "delimiter": null,
+    "digital_id": null,
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 3.2028284072875977,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": "2015647209/",
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "is_partial": true,
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/item/2015647209/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/item/2015647209/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "shards": [
+      "00"
+    ],
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "layouts/item/layout",
+    "timestamp": 1795113655.5464022,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=pos&pk=2015647209&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2021689856",
+        "http://www.loc.gov/item/2021689856/",
+        "https://hdl.loc.gov/loc.gdc/gdcwebcasts.150803law1300",
+        "http://www.loc.gov/resource/gdcwebcasts.150803law1300/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress. prints and photographs division",
+        "library of congress",
+        "law library of congress (u.s.)"
+      ],
+      "date": "2015",
+      "dates": [
+        "2015"
+      ],
+      "description": [
+        "Photographer Bob Adelman joined Ira Glasser in a program reflecting on the ongoing struggle for human rights in America."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-04-28T19:52:13.522Z",
+      "group": [
+        "gdc/webcasts",
+        "catalog-split-15",
+        "catalog",
+        "cataloged-event-videos",
+        "main-catalog-split-15"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2021689856/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gdc/gdcwebcasts/15/08/03/la/w1/30/0/150803law1300/150803law1300_612.0_thumb.jpg"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "video/mp4",
+        "image/jpeg",
+        "application/xml"
+      ],
+      "number": [
+        "2022-11-09t14:48:27",
+        "http://www.loc.gov/item/webcast-7163",
+        "online resource",
+        "2021689856"
+      ],
+      "online_format": [
+        "video",
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "partof": [
+        "law library of congress",
+        "prints and photographs division",
+        "general collections",
+        "event videos",
+        "catalog"
+      ],
+      "score": 10.21842,
+      "shelf_id": "http://lccn.loc.gov/2021689856",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "american liberty",
+        "american history",
+        "human rights in america",
+        "biography, history",
+        "america",
+        "american",
+        "human rights",
+        "civil liberty"
+      ],
+      "timestamp": "2025-05-09T16:14:18.400Z",
+      "title": "Visions of Liberty",
+      "type": [
+        "moving image"
+      ],
+      "url": "https://www.loc.gov/item/2021689856/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/artists-posters/about-this-collection/related-resources/"
+      ],
+      "campaigns": [],
+      "description": [
+        "Selected Bibliography Ades, Dawn, et al. The 20th-century poster: design of the avant-garde : posters.2nd ed. Minneapolis; New York: Walker Art Center; Abbeville Press, 1990. Call number: NC1815 .A33 1990 Appelbaum, Stanley. The Complete"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-19T06:33:51.375Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/artists-posters/about-this-collection/related-resources/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/artists-posters/500_500.jpg"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "posters: artist posters"
+      ],
+      "score": 8.472491,
+      "shelf_id": "~/collections/artists-posters/about-this-collection/related-resources/",
+      "site": [
+        "cms"
+      ],
+      "timestamp": "2026-11-19T08:28:36.466Z",
+      "title": "Related Resources | About this Collection | Posters: Artist Posters | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/artists-posters/about-this-collection/related-resources/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/artists-posters/about-this-collection/rights-and-access/"
+      ],
+      "campaigns": [],
+      "description": [
+        "The Library of Congress does not own rights to material in its collections. Therefore, it does not license or charge permission fees for use of such material and cannot grant or deny permission to publish or otherwise distribute the material."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-19T06:33:51.375Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/artists-posters/about-this-collection/rights-and-access/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/artists-posters/500_500.jpg"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "posters: artist posters"
+      ],
+      "score": 8.472491,
+      "shelf_id": "~/collections/artists-posters/about-this-collection/rights-and-access/",
+      "site": [
+        "cms"
+      ],
+      "timestamp": "2026-11-19T08:28:36.466Z",
+      "title": "Rights and Access | About this Collection | Posters: Artist Posters | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/artists-posters/about-this-collection/rights-and-access/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2021668043/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_14291/",
+        "http://www.loc.gov/resource/wdl.14291/",
+        "http://lccn.loc.gov/2021668043",
+        "https://hdl.loc.gov/loc.wdl/wdl.14291"
+      ],
+      "campaigns": [],
+      "date": "1800-01-01",
+      "dates": [
+        "1800"
+      ],
+      "description": [
+        "This manuscript containing fine paintings of cats is in the format of a samut khoi (Thai folding book) with 12 folios, which open from top to bottom. It was produced in the 19th century in central Thailand. Folding books were usually made from the bark of mulberry trees; minerals, plant liquids, and occasionally materials imported from China and Europe were used as paints. Sometimes the paper was blackened with lampblack or lacquer to make the paper stronger and more resistant to damage by insects or humidity. Such books were mainly used for the production of non-religious manuscripts in central Thailand. The rather short captions give descriptions of the features of different types of cats that were known in Siam (present-day Thailand). For each type of cat there is also a note explaining what effect keeping this cat might have on its owner. Unfortunately, as is often the case with Thai manuscripts, no author name, illustrator name, or date is given in the manuscript. In 19th century Siam, there was a tradition of producing treatises on animals that  played important roles at the royal court and in monasteries. Among such were, first of all, elephants, particularly albinos, but also horses and cats. The breeding of the famous Siamese cats was originally reserved for the royal family. Certain cats also were believed to be the \"keepers\" of Buddhist temples, which resulted in these cats being closely guarded and highly revered. There was a strong belief that certain types of cats could bring good luck, prosperity, or health to the owner, whereas other types of cats were regarded as unlucky and to be avoided. For example, a white cat with nine black spots, auspicious green eyes, and a strong and beautiful voice was regarded as a lucky cat. It was said that however poor the owner of this cat might be, he or she would become a respected person and gain a high social status. The manuscript was brought to the British Library in February 2011 by the wife of an elderly manuscripts collector in the United Kingdom. The manuscript could easily be identified as a treatise on cats, similar to a manuscript already in the library's Thai collections (Or 16008). The significant difference between the two manuscripts is that the illustrations in this item are watercolor paintings on cream-colored paper, whereas the other manuscript contains drawings in white chalk on blackened paper."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T05:37:07.356Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-00",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-00",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021668043/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:6.25/0/default.jpg#h=270&w=407",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:12.5/0/default.jpg#h=541&w=814",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:25/0/default.jpg#h=1082&w=1628",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:50/0/default.jpg#h=2165&w=3257",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:29:1:wdl_14291:or_16797_f004r/full/pct:100/0/default.jpg#h=4330&w=6514"
+      ],
+      "index": 4,
+      "language": [
+        "thai"
+      ],
+      "location": [
+        "thailand"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021-06-01t15:58:38",
+        "2021668043"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "the british library",
+        "world digital library",
+        "world digital library - partner items"
+      ],
+      "score": 8.049566,
+      "shelf_id": "http://lccn.loc.gov/2021668043",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "cats",
+        "1800 to 1899",
+        "folklore",
+        "cat breeds",
+        "buddhism",
+        "thailand"
+      ],
+      "timestamp": "2022-09-11T21:39:50.105Z",
+      "title": "Treatise on Cats.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021668043/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/cfr1974025-T9CIIIP355/",
+        "http://www.loc.gov/resource/cfr.cfr1974025-T9CIIIP355/",
+        "http://www.loc.gov/item/cfr.cfr1974025-T9CIIIP355/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "national archives and records administration"
+      ],
+      "date": "1974-01-01",
+      "dates": [
+        "1974"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-05-24T20:17:08.950Z",
+      "group": [
+        "cfr107",
+        "code-of-federal-regulations-batch-4"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/cfr1974025-T9CIIIP355/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/cfr/cf/r1/97/40/25/-T/9C/II/IP/35/5/cfr1974025-T9CIIIP355/cfr1974025-T9CIIIP355.gif#h=150&w=100"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "law library of congress",
+        "code of federal regulations: 1974 revision",
+        "code of federal regulations: title 9: animals and animal products",
+        "code of federal regulations"
+      ],
+      "score": 8.049566,
+      "shelf_id": "Call Number: KF70.A3 Series: Title 9: Animals And Animal Products Series: 1974 Revision",
+      "subject": [
+        "agricultural research",
+        "dogs",
+        "law",
+        "united states",
+        "government documents",
+        "cats",
+        "animal practices",
+        "periodical",
+        "administrative law and regulatory procedures",
+        "u.s. department of agriculture (u.s.d.a.)",
+        "animals",
+        "government",
+        "executive agencies",
+        "code of federal regulations",
+        "law library"
+      ],
+      "timestamp": "2022-03-22T23:45:51.756Z",
+      "title": "Code of Federal Regulations: Certified Products For Dogs, Cats, And Other Carnivora; Inspection, Certification, And Identification As To Class, Quality, Quantity, And Condition, 9 C.F.R. (1974)",
+      "url": "https://www.loc.gov/item/cfr1974025-T9CIIIP355/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/cfr1976023-T9CIIIP355/",
+        "http://www.loc.gov/resource/cfr.cfr1976023-T9CIIIP355/",
+        "http://www.loc.gov/item/cfr.cfr1976023-T9CIIIP355/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "national archives and records administration"
+      ],
+      "date": "1976-01-01",
+      "dates": [
+        "1976"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-05-25T15:30:03.461Z",
+      "group": [
+        "cfr109",
+        "code-of-federal-regulations-batch-5"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/cfr1976023-T9CIIIP355/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/cfr/cf/r1/97/60/23/-T/9C/II/IP/35/5/cfr1976023-T9CIIIP355/cfr1976023-T9CIIIP355.gif#h=150&w=100"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "law library of congress",
+        "code of federal regulations: 1976 edition",
+        "code of federal regulations: title 9: animals and animal products",
+        "code of federal regulations"
+      ],
+      "score": 8.049566,
+      "shelf_id": "Call Number: KF70.A3 Series: Title 9: Animals And Animal Products Series: 1976 Edition",
+      "subject": [
+        "agricultural research",
+        "dogs",
+        "law",
+        "united states",
+        "government documents",
+        "cats",
+        "animal practices",
+        "periodical",
+        "administrative law and regulatory procedures",
+        "u.s. department of agriculture (u.s.d.a.)",
+        "animals",
+        "government",
+        "executive agencies",
+        "code of federal regulations",
+        "law library"
+      ],
+      "timestamp": "2022-03-22T23:37:31.547Z",
+      "title": "Code of Federal Regulations: Certified Products For Dogs, Cats, And Other Carnivora; Inspection, Certification, And Identification As To Class, Quality, Quantity, And Condition, 9 C.F.R. (1976)",
+      "url": "https://www.loc.gov/item/cfr1976023-T9CIIIP355/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \ndisplay only as thumbnails outside the Library of Congress because of rights \nconsiderations, but you have access to larger size images on site.)\n</p>\n\n<p>  \nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n\n<p> \n<ol>\n<p>\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \npartially depend on whether it was made from the original or an \nintermediate such as a copy negative or transparency. If the Reproduction \nNumber field above includes a reproduction number that starts with \nLC-DIG..., then there is a digital image that was made directly \nfrom the original and is of sufficient resolution for most publication\n purposes.\n</li> \n</p>\n\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \nYou can use the reproduction number to purchase a copy from Duplication \nServices.  It will be made from the source listed in the parentheses after\n the number.  \n<p> \nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \n desire a copy showing color or tint (assuming the original has any), \n you can generally purchase a quality copy of the original in color by \n citing the Call Number listed above and including the catalog record \n (&quot;About This Item&quot;) with your request.\n </p>\n</li>\n\n<li><strong>If there is no information listed in the Reproduction Number field \nabove:</strong> You can generally purchase a quality copy through \nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n your request.\n</li>\n</ol>\n</p>\n\n<p> \nPrice lists, contact information, and order forms are available on the\n <a href=\"//www.loc.gov/duplicationservices/\">Duplication Services Web site</a>.  \n</p>\n\n\n\n",
+  "resources": [
+    {
+      "caption": "digital file from original item",
+      "files": [
+        [
+          {
+            "height": 0,
+            "levels": 1,
+            "mimetype": "image/tiff",
+            "size": 58461888,
+            "url": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/43500/43507u.tif",
+            "width": 0
+          },
+          {
+            "height": 150,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 30100,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43507_150px.jpg",
+            "width": 119
+          },
+          {
+            "height": 640,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 57504,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43507r.jpg",
+            "width": 509
+          },
+          {
+            "height": 1024,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 328611,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43507v.jpg",
+            "width": 814
+          }
+        ]
+      ],
+      "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/43500/43507_150px.jpg",
+      "url": "https://www.loc.gov/resource/ppmsca.43507/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1795113658749,
+  "unrestricted": true
+}
